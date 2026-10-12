@@ -19409,6 +19409,173 @@
         "colour",
         "experiments"
       ]
+    },
+    {
+      "date": "2026-10-12",
+      "source": "daily",
+      "kind": "site",
+      "site": {
+        "name": "Raycast",
+        "url": "https://www.raycast.com/"
+      },
+      "image": "images/2026-10-12-raycast.png",
+      "category": "Productivity software / Mac launcher",
+      "tagline": "A near-black launcher site that writes its four promises onto the keys of a ghosted keyboard, so the benefits sit on the tool you use the app with.",
+      "summary": "Raycast sells a keyboard-driven launcher, and the page keeps returning to the keyboard. The hero is two lines of large white sans on near-black with one light 'Download for Mac' button and the requirements set below it in small grey mono. Further down, the value props aren't feature cards. They are four keycaps lit inside a faint full-width keyboard: Fast, Ergonomic, Personal, Reliable. After that the page is a run of product proof: an extension carousel, a mock AI chat window, a wall of named users, and tiles for snippets and hotkeys. It closes on 'Take the short way.' Caveat: it is long and repeats the same dark-glass card many times, so the middle third can feel like a catalogue.",
+      "whatWorks": [
+        "The four value props are printed on four lit keycaps inside a ghosted keyboard ('Fast. Think in milliseconds.', 'Reliable. 99.8% crash-free rate.'), so the benefit list doubles as a picture of the product's input",
+        "Every claim uses a two-tone sentence: a bold white first word or line, then a grey continuation ('It's not about saving time. / It's about feeling like you're never wasting it.'). You can scan the white and read the grey",
+        "Under the single download button sits the fine print in small grey mono ('macOS Tahoe and Apple Silicon required', 'Install via Homebrew | Download V1'), so the objection is answered right where the click happens",
+        "The headlines are short, ordinary sayings ('There's an extension for that.', 'Don't repeat yourself.', 'Take the short way.'), and each one would make sense to someone who has never heard of the product",
+        "The palette is near-black with white type, and nearly all the colour comes from the product: red glow behind the hero mock-up, app-brand colours on the extension cards (Linear purple, Google Translate blue, Spotify green)",
+        "The reliability claim is a counted number (99.8% crash-free) rather than an adjective, set in the same grey as the rest of the line"
+      ],
+      "sections": [
+        {
+          "name": "Hero",
+          "notes": "'Your shortcut to everything.' in about 72px white sans, centred, with a two-line grey subhead. A long empty gap, then one light pill 'Download for Mac' with an Apple glyph. The system requirements and Homebrew option sit below it in tiny grey mono, then a secondary outlined pill, 'The Raycast Keyboard →'. With one primary action and the fine print right under it, nothing competes for the click."
+        },
+        {
+          "name": "Product window",
+          "notes": "'Take shortcuts, not detours. / One interface, everything you need.' over a full macOS desktop mock-up with the Raycast window open on a red glow. The product's interface is the hero image, not an illustration of it."
+        },
+        {
+          "name": "Value props on the keyboard",
+          "notes": "Copy and a Download button on the left. On the right, a faint full-width keyboard where four keys are lit as cards with an icon, a bold word and a grey phrase: Fast, Ergonomic, Personal, Reliable. The four claims are placed on the thing you use the product with, rather than in an anonymous four-card grid."
+        },
+        {
+          "name": "Extensions",
+          "notes": "'There's an extension for that.' with tabs for Productivity, Engineering, Design and Writing. A horizontal carousel of tall cards, each in the partner app's own colour with a live mini-UI (Linear's icons, Google Translate's word list, Spotify's player). Arrow buttons and 'Browse thousands more'."
+        },
+        {
+          "name": "AI + social proof",
+          "notes": "'Meet your new virtual assistant' is a full mock chat window that syncs Linear tasks into Things, followed by Quick AI and AI Extensions panels. Then 'Built for professionals like you.' is a row of named avatars with roles (Guillermo Rauch, CEO Vercel) and Favorite Feature and Top Extension callouts."
+        },
+        {
+          "name": "Automation & 'What else'",
+          "notes": "'Don't repeat yourself.' has a bento of Snippets, Quicklinks and Hotkeys tiles, with ⌘ + Command + S drawn as keycaps. 'What else can Raycast do?' is a paragraph where the capabilities are highlighted inline in white against grey ('Manage your windows.'), which reads as one sentence rather than a feature list."
+        },
+        {
+          "name": "Community, developers, footer",
+          "notes": "Slack and X cards show live member counts, followed by a YouTube grid. 'Build the perfect tools.' points to the API docs. The closing CTA is 'Take the short way.' with an isometric cube. The footer is six link columns plus a newsletter field."
+        }
+      ],
+      "principle": {
+        "title": "Print the benefits on the object",
+        "explanation": "A grid of four feature cards could belong to any product. When the same four claims are placed on the thing the product is used through or lives in (Raycast's keycaps), the layout shows what the product is before anyone reads it, and the claims become harder to swap for a competitor's.",
+        "howToApply": "For a listing page or flyer, put the three or four selling points on the property itself: callouts pinned to a ghosted floor plan or an elevation line drawing ('South-facing. Light until 8pm.', 'Primary suite. 420 sq ft.'). Use a bold first word and a grey continuation, and give one claim a counted number instead of an adjective."
+      },
+      "tags": [
+        "layout",
+        "typography",
+        "dark-mode",
+        "product-ui",
+        "value-props"
+      ]
+    },
+    {
+      "date": "2026-10-12",
+      "source": "daily",
+      "kind": "ad",
+      "site": {
+        "name": "Tommy Hilfiger — 'Fall '26: Only In New York' (360° key visuals, film and social)",
+        "url": "https://www.adsoftheworld.com/campaigns/fall-26-only-in-new-york"
+      },
+      "image": "images/2026-10-12-ad-tommy-hilfiger.jpg",
+      "category": "Fashion campaign key visual / 360° (film, social, OOH)",
+      "tagline": "One real address carries the whole campaign: Travis Kelce as a 'guest in residence' at The Plaza, where every frame stages a chance New York encounter.",
+      "when": "Launched 1 September 2026, worldwide. By General Idea, shot by Lachlan Bailey, film directed by Bardia Zeinali",
+      "summary": "Tommy Hilfiger's Fall 2026 campaign, Kelce's debut as global ambassador, is set at one address Hilfiger himself lived in for more than a decade. Each still and scene of the film is a chance meeting at or near The Plaza: Kelce on the checkerboard sidewalk under the gold-lit marquee, a doorman on the red stair, a yellow cab at the kerb, and then Jisoo, Gigi Hadid, Peggy Gou, Frances Tiafoe and Carmelo Anthony 'happening by'. Because the clothes (camel overcoat, cable knits, varsity jacket) are worn in a recognisable place, the prep basics become a story about the city. With 66 assets, it works as a template more than a single ad: the same address, light and props are reused in every frame, and only the encounter changes.",
+      "whatWorks": [
+        "The setting is a single named landmark instead of a studio, and the brand states a real reason it belongs there (Tommy lived at The Plaza), which makes the place proof rather than backdrop",
+        "The New York signals are repeated in every frame (doorman, red stair carpet, gold-bulb marquee, checkerboard paving, yellow cab), so even a crop with no logo reads as the campaign",
+        "Low, warm late-afternoon sun shines straight into the lens down the avenue, and the same grade is used on every image and in the film, so 66 pieces look like one shoot",
+        "The 'guest in residence' framing gives the cast a reason to cross paths. Each celebrity cameo is a chance meeting, so adding a face adds to the story rather than starting a new one",
+        "The product is a few signature pieces (camel coat, varsity 'H', cable knit) shown in full-length shots, so the clothes are as legible as the star",
+        "The film ends with Tommy Hilfiger driving past in a yellow cab, a founder cameo that signs off the campaign"
+      ],
+      "sections": [
+        {
+          "name": "Hook",
+          "notes": "A recognisable star in a recognisable place, mid-stride and smiling off-camera, as if caught arriving. The feed reads it as a street-style photo before it reads it as an ad."
+        },
+        {
+          "name": "Message / headline",
+          "notes": "'Only In New York' / 'Welcome to Tommy's New York.' The line makes a claim about place, not product, and the cast list (fashion, music, sport, entertainment) shows it: only at this address would these people meet."
+        },
+        {
+          "name": "Visual / hero",
+          "notes": "In the lead image, the Plaza's columns and doorman fill the left third and Kelce, in a camel double-breasted coat with a leather holdall, is placed slightly right of centre. A yellow cab pulls in on the right, and backlight flares from the end of the avenue. Every frame reuses the same vocabulary: the cab, the paving, the brass rail, the low sun."
+        },
+        {
+          "name": "CTA",
+          "notes": "Commercially it's quiet. The collection is 'available now on tommy.com, in stores and at partners', and the 'Tommy Icons' line names the pieces to buy. The CTA is the product line, and the images are left to do the persuading."
+        }
+      ],
+      "principle": {
+        "title": "Make a real address the campaign's recurring character",
+        "explanation": "A celebrity alone gives attention, and the setting is what gives the campaign meaning. When every frame comes back to one named place, with a stated reason the brand belongs there and the same few street signals repeated, the campaign becomes recognisable in any crop and can grow to dozens of assets without drifting.",
+        "howToApply": "For a listing or neighbourhood campaign, choose the property's one most recognisable local landmark (the doorman entrance, the corner café, the harbour wall) and shoot every piece there at the same hour, with the same two or three local props in frame. Write a one-line reason the place matters ('The agent has sold on this street for 20 years'), and vary only who or what appears in front of it."
+      },
+      "tags": [
+        "place",
+        "art-direction",
+        "consistency",
+        "celebrity",
+        "fashion"
+      ]
+    },
+    {
+      "date": "2026-10-12",
+      "source": "daily",
+      "kind": "designer",
+      "site": {
+        "name": "Rudolph de Harak",
+        "url": "https://en.wikipedia.org/wiki/Rudolph_de_Harak"
+      },
+      "image": "images/2026-10-12-designer-rudolph-de-harak.jpg",
+      "category": "American modernism — book covers, exhibition & environmental graphics",
+      "when": "1924–2002 · American",
+      "tagline": "Treated about 350 McGraw-Hill paperback covers as one long experiment inside a fixed grid, then took the same modular thinking onto building façades and museum walls.",
+      "summary": "De Harak was largely self-taught. Lectures by Will Burtin and György Kepes in 1947 turned him to modernism, and he went on to help found the Los Angeles Society for Contemporary Designers with Saul Bass and Alvin Lustig. He opened his New York office in 1950. For McGraw-Hill he designed close to 350 paperback covers on philosophy, psychology and sociology. Each one kept the same grid and a narrow set of type (Franklin Gothic and News Gothic, later Akzidenz-Grotesk and Helvetica), and each one tried something new inside it: op-art patterns, photograms, abstract symbols. He later scaled the method up to the three-storey digital clock at 200 Water Street (1971; 72 square modules that light up the hour, minute and second), the Expo 67 'Man, His Planet and Space' pavilion and the Met's Egyptian Wing. He taught at Cooper Union for about 25 years and received the 1992 AIGA Medal.",
+      "whatWorks": [
+        "Fix the frame before the first cover: one grid, one type position and two or three typefaces for the whole series, so all your effort goes into the image",
+        "Use a long commission as a laboratory. Each instalment tests one technique (pattern, optical illusion, photogram, a single symbol), and the fixed frame keeps the series coherent while you experiment",
+        "Look for the 'hidden order' in the subject. Read the book or brief until you find its structure, then draw that structure as an abstract image instead of illustrating the literal topic",
+        "Allow nothing extraneous. If an element doesn't do a job, cut it, so the few that remain can be large and simple",
+        "Scale a module rather than redesigning. The Water Street clock is one square tile repeated 72 times, and the meaning comes from which tiles are lit",
+        "Design environments the way you design pages. Building faces, scaffolds and gallery walls get the same grid, type discipline and colour economy as a book cover"
+      ],
+      "sections": [
+        {
+          "name": "How he begins",
+          "notes": "He starts from the content's underlying structure. In his words, he was 'always looking for the hidden order': he worked out what a philosophy or psychology title was really about, then looked for a geometric or optical equivalent rather than a literal picture. The first decision on a series was the fixed frame (grid, title zone, typeface), made once."
+        },
+        {
+          "name": "Core method",
+          "notes": "The series is the laboratory. With the frame fixed across hundreds of McGraw-Hill covers, each new jacket was free to test one idea (Dada collage, Abstract Expressionist mark-making, op-art moiré, photography) without breaking the family. Constraint and experiment fed each other: the more rigid the frame, the more freedom the image had."
+        },
+        {
+          "name": "Signature technique",
+          "notes": "Modular repetition made legible by state. The 200 Water Street clock gives each hour 1–12 and each minute/second 00–59 its own square, so 72 identical tiles show the time by which ones are lit. The same idea runs through the covers, where one repeated unit (a dot, a bar, a square) becomes an image through variation in colour, spacing or rhythm."
+        },
+        {
+          "name": "Decision rules / philosophy",
+          "notes": "'Rational simplicity': geometry, sans-serif type and as few elements as the job allows. Communication should be efficient and also open to interpretation, never just literal. His student and partner Richard Poulin summed up the lesson: design 'is not a practice. It's a way of seeing, a way of living.'"
+        }
+      ],
+      "principle": {
+        "title": "Lock the frame once, then make every instalment an experiment",
+        "explanation": "Most series fail one of two ways. Either each piece is redesigned from scratch and the set falls apart, or the template is filled in mechanically and every piece looks the same. De Harak fixed the grid, type and title position for hundreds of covers and spent all of his invention on the image. The fixed frame kept the series recognisable, and the experiments kept it alive.",
+        "howToApply": "For a recurring Aperture series (weekly listing posts, the Power Pack flyers, a collection page), write down the fixed frame once: grid, logo position, headline size and typeface, price line. Then give each new piece one deliberate experiment inside it, such as a different crop rule, a single-colour duotone, a floor-plan line drawing or an extreme detail. Log what each experiment was so the series builds a library of techniques."
+      },
+      "tags": [
+        "grid",
+        "series",
+        "modernism",
+        "constraint",
+        "environmental-graphics"
+      ]
     }
   ]
 }
