@@ -19576,6 +19576,176 @@
         "constraint",
         "environmental-graphics"
       ]
+    },
+    {
+      "date": "2026-10-19",
+      "source": "daily",
+      "kind": "site",
+      "site": {
+        "name": "Wellcome Collection",
+        "url": "https://wellcomecollection.org/"
+      },
+      "image": "images/2026-10-19-wellcome-collection.png",
+      "category": "Museum / nonprofit",
+      "tagline": "A free London museum whose homepage is a dated, access-labelled listings board for this week — and whose footer is the visitor desk.",
+      "summary": "Wellcome Collection skips the brand film entirely: one plain sentence says what the place is, one exhibition gets the hero, and the rest of the page is a calendar you can act on. Every card carries the same stack — type chip on the photo, title in the house face, pin-icon venue, dates and times, then access labels in black chips — so a wheelchair user, a BSL user or a parent with a buggy can decide from the card without opening it. The system is two typefaces (the heavy, rounded custom Wellcome Bold for titles, Inter for everything else), warm-grey card panels, one yellow used only as a short rule and as a label chip, and near-black for the hero panel and footer. It is not showy, and that is the point: nothing on the page is decoration.",
+      "whatWorks": [
+        "A one-sentence self-description under the nav (\"A free museum and library exploring health and human experience\") instead of a tagline — the word 'free' and the subject in eleven words.",
+        "Hero as photo + solid near-black panel side by side: the exhibition image is never typed over, and the 'Exhibition' chip sits on the seam between them.",
+        "One section is literally 'This week': every card shows real dates (26 March – 29 November 2026), a venue with a pin icon, a green 'Now on' dot — the homepage is a calendar, not a mood.",
+        "Access as metadata, not a policy page: black chips reading 'Relaxed', 'Audio described', 'British Sign Language interpreted' sit at the foot of each card, and a four-icon line (wheelchair, BSL, AD, CC) closes the section.",
+        "Yellow has exactly two jobs — a short 6-word-wide rule above each section heading and the category chips — so it reads as a label colour, never as a brand wash.",
+        "The footer answers the three visit questions live: address + 'Getting here', 'Today's opening times' as a four-row table (Galleries closed; Library, Café, Shop 10:00–18:00), and 'Our building has: step free access, hearing loops'."
+      ],
+      "sections": [
+        {
+          "name": "Header & self-description",
+          "notes": "Stacked lowercase wordmark, six-word nav (Visit us, What's on, Stories, Collections, Get involved, About us), search and account icons. Below it, not a slogan but a factual sentence set in the display face. It tells a first-time visitor three things at once: it's free, it's a museum and library, and what it's about."
+        },
+        {
+          "name": "Hero (one exhibition)",
+          "notes": "A 60/40 split: installation photograph of the galleries on the left, a near-black panel on the right carrying title in Wellcome Bold and a two-line dek in Inter. A yellow 'Exhibition' chip sits on the top edge of the panel. No type on the image, no button — the whole block is the link."
+        },
+        {
+          "name": "This week",
+          "notes": "A 3-column grid of nine cards on warm-grey panels: three running exhibitions/displays with date ranges and 'Now on' dots, then six dated events for Saturday 24 and Sunday 25 October with venue, time window and 'See all dates/times'. The type chip (Exhibition / Display / Session / Gallery tour / Relaxed opening / Permanent exhibition) overlaps the bottom-left of each photo; access chips sit at the bottom. A line of four access icons and an outlined 'All exhibitions and events →' button close it."
+        },
+        {
+          "name": "In focus",
+          "notes": "Three editorial tiles — a guest-edited article series ('The Joy of Being Disabled'), the latest book, and the shop — same card module as above but with longer deks. It is the site's only merchandising, and the shop is one tile among three."
+        },
+        {
+          "name": "Latest stories",
+          "notes": "Four story cards with a format chip (In pictures / Short film / Article / Book extract), title, byline and 'Part of…' series link. The museum's publishing arm uses the same card as its events — one component, two content types."
+        },
+        {
+          "name": "Newsletter",
+          "notes": "The only full-bleed colour band on the page, pale yellow: a heading, an email field, a consent checkbox written in plain English and a green 'Subscribe' button. Privacy copy is in the band itself, not a modal."
+        },
+        {
+          "name": "Footer (visitor desk)",
+          "notes": "Near-black. Four columns: address, phone, email and 'Getting here'; 'Today's opening times' as a live table (Galleries closed on a Monday, Library/Café/Shop 10:00–18:00); 'Our building has:' with icon rows for step-free access and hearing loops plus an 'Accessibility' link; and the nav repeated. Then the legal row, social icons, a Creative Commons BY 4.0 licence line and 'Back to top'."
+        }
+      ],
+      "principle": {
+        "title": "Make the footer answer the visit, with today's numbers",
+        "explanation": "The questions a real visitor has at the bottom of a page are practical — where is it, is it open right now, can I get in — and Wellcome answers them in the footer with live data rather than a 'Contact' link. Because the opening-times table is computed for today (galleries 'closed' on the Monday the page was captured), the footer never lies and never needs a visit to a second page.",
+        "howToApply": "On the Aperture property and collection pages, turn the footer into the desk: the listing agent's office address with a map link, the next viewing or open-house date and time pulled from the board, and the practical facts (parking, step-free, lift, pets) as icon rows. For the EU pages show the office's local time and today's hours. Keep it as a table, not prose, and let it update from data rather than from a copy edit."
+      },
+      "tags": [
+        "museum",
+        "accessibility",
+        "cards",
+        "footer",
+        "typography",
+        "nonprofit"
+      ]
+    },
+    {
+      "date": "2026-10-19",
+      "source": "daily",
+      "kind": "ad",
+      "site": {
+        "name": "Volkswagen — 'The Force' (YouTube pre-release + Super Bowl XLV spot)",
+        "url": "https://www.youtube.com/watch?v=ZEBDwtlbnkY"
+      },
+      "image": "images/2026-10-19-ad-volkswagen-the-force.jpg",
+      "category": "YouTube film (released online first) / Super Bowl TV spot",
+      "tagline": "Sixty seconds with no dialogue, one product feature, and a film the audience had already shared eight million times before the paid slot ran.",
+      "when": "Posted to YouTube in the first week of February 2011, five days before it aired in Super Bowl XLV on 6 February 2011; Deutsch LA for the 2012 Passat, directed by Lance Acord",
+      "summary": "A small boy in a full Darth Vader costume stalks the house trying to use the Force on the washing machine, the dog, a doll and his sandwich; nothing happens. He tries the Passat in the driveway and it starts — because his father, watching from the kitchen window, has pressed the remote start. Deutsch LA cut a 1:02 version for the web and a :30 for the broadcast, and Volkswagen put the long cut on YouTube days before the game: about eight million views before kickoff, fifteen million by the Monday after, 49 million in its first year and, by 2013, the most-shared ad ever made. The craft is restraint — the product's one feature is the punchline, the car appears for a few seconds, and the brand has no lines.",
+      "whatWorks": [
+        "Release the long cut online before the paid airing, so the broadcast confirms something people have already passed around rather than introducing it.",
+        "No dialogue and one borrowed cue — the Imperial March — so the film survives muted feeds and foreign markets; the costume does the exposition.",
+        "A repeat structure (fails on the washer, the dryer, the dog, the doll, the sandwich) that teaches the audience the rule before the one exception that sells the feature.",
+        "The feature — remote start — is shown in a single, silent cutaway of a hand on a key fob; the ad never names it, so the viewer discovers it.",
+        "The reaction, not the trick, is the money shot: the boy's startled stagger backwards is the frame everyone remembers and the still every outlet used.",
+        "Two lengths cut for two placements from one shoot: 1:02 for the web where attention is earned, :30 for the slot where it is bought."
+      ],
+      "sections": [
+        {
+          "name": "Hook",
+          "notes": "A four-foot Darth Vader walks a suburban hallway to the Imperial March. The costume is a complete piece of exposition — mythology, menace and childhood in one silhouette — so the first three seconds explain the whole premise without a word."
+        },
+        {
+          "name": "Message / structure",
+          "notes": "Five failed attempts build a pattern (the audience knows he can't do it), then one success breaks it. The message is a single feature, remote start, and it is delivered by a father in the kitchen pressing a fob — a reveal cut to the audience that the child never sees."
+        },
+        {
+          "name": "Visual / hero",
+          "notes": "Shot by Lance Acord in real daylight with the Passat parked in a real driveway; the car is lit like a family car, not a studio hero, and is on screen for only a few seconds. The emotional climax is the child's physical reaction, filmed from behind so the helmet stays in character."
+        },
+        {
+          "name": "CTA / end card",
+          "notes": "A plain end card for the all-new 2012 Passat and the VW roundel. No offer, no URL, no voice-over — the brand's confidence is in letting the film end on the laugh, and the online pre-release did the distribution the CTA would normally ask for."
+        }
+      ],
+      "principle": {
+        "title": "Publish the film before you pay for the slot",
+        "explanation": "Volkswagen inverted the usual order — paid media first, sharing later — and let the paid airing land on a film that already had eight million views and its own momentum. The slot stopped being the launch and became proof the audience had already voted; the long cut lived where people share, the short cut where they are interrupted.",
+        "howToApply": "For an Aperture listing ad, post the clip organically on the agent's channels and the property page three to five days before the StackAdapt flight goes live, so the paid impressions point at a video that already has views and comments — and cut two lengths from the same footage: a longer one for the organic post, a shorter one for the paid unit."
+      },
+      "tags": [
+        "video",
+        "humour",
+        "pre-release",
+        "super bowl",
+        "storytelling",
+        "automotive"
+      ]
+    },
+    {
+      "date": "2026-10-19",
+      "source": "daily",
+      "kind": "designer",
+      "site": {
+        "name": "Bob Noorda",
+        "url": "https://en.wikipedia.org/wiki/Bob_Noorda"
+      },
+      "image": "images/2026-10-19-designer-bob-noorda.jpg",
+      "category": "Signage systems & corporate identity / Italian modernism (Unimark co-founder)",
+      "when": "1927–2010 · Dutch-born, Italian",
+      "tagline": "Made the Milan Metro readable from a moving train — one 25 cm band, the station name every five metres, a Helvetica redrawn by hand for the job.",
+      "summary": "Bob Noorda trained under Mart Stam at the Amsterdam school that became the Rietveld Academie, moved to Milan in 1954, became Pirelli's art director in 1961, and in 1965 co-founded Unimark International with Massimo Vignelli. His two great systems are the Milan Metro signage (Compasso d'Oro 1964, shared with architects Franco Albini and Franca Helg) and, with Vignelli, the 1966–70 New York City subway signage; alongside them he drew more than 170 logos — Feltrinelli, Mondadori, Touring Club Italiano, Regione Lombardia, Fusital, Zegna. He is the designer who proved that wayfinding is a system you place, not a set of signs you decorate.",
+      "whatWorks": [
+        "Spend the first weeks in the environment, not the studio: for New York he went underground every day recording passenger flow to find the points where people actually decide.",
+        "Place information only at the point of decision — never before, never after — and delete everything that repeats or contradicts it.",
+        "Fix one carrier and let the whole system live in it: a 25 cm band at the top of every Milan platform wall, above advertising height, in the line's colour.",
+        "Set the repeat interval from the reading condition: the station name recurs every five metres so it can be read from any car of a moving train.",
+        "Redraw the typeface for the job rather than licence the nearest thing — he hand-drew 64 letters and signs from Helvetica for the band.",
+        "Judge a logo as a sign a child could read at once; his kit was 'just a few pencils'."
+      ],
+      "sections": [
+        {
+          "name": "How they begin",
+          "notes": "With fieldwork, not sketches. Vignelli recalled that for the New York subway Noorda spent every day underground recording traffic flow to determine the decision points where signs had to go. The brief is translated into a map of moments — where does a person stop and need to choose — before any artwork exists. In Milan the signage was developed together with Albini and Helg's architecture rather than after it, so the carrier and the walls were one decision."
+        },
+        {
+          "name": "Core method",
+          "notes": "Reduce the system to a single carrier and a placement rule. The Milan carrier is a continuous 25 cm band at the top of the station walls (high enough not to be mistaken for advertising), red-orange for Line 1 and light green for the future Line 2, with the station name set into it and repeated every five metres so passengers in any car can read it while the train is moving. Arrows, exits and interchange information hang off the same band. The 1964 Compasso d'Oro jury praised exactly this: 'the in-depth study of the set of signals, their hierarchical relationships and their location.'"
+        },
+        {
+          "name": "Signature technique",
+          "notes": "Drawing the letterforms for the condition. He took Helvetica as the base and hand-drew 64 letters plus signs adapted to the band — originally capitals only — and the same instinct runs through the logos: Feltrinelli, Mondadori, Touring Club, the Lombardy region, each a flat, single-weight sign built, as Mario Piazza put it, to be 'as easy to read as a child's picture book'. After his death ATM revived the face as 'Noorda'."
+        },
+        {
+          "name": "Decision rules / philosophy",
+          "notes": "Remove the superfluous; communicate in what he called a synthetic language in which services speak to citizens. Immediacy over expression — a mark must be understood at the first glance, from a distance, in motion. And protect the system over the ego: when the Metro's president vetoed his mirrored double-M logo, the only piece of the job he said 'didn't work out', the band, type and placement rules shipped intact."
+        }
+      ],
+      "principle": {
+        "title": "Set the repeat interval from how the reader moves, not from where the layout has room",
+        "explanation": "Noorda's five-metre rule came from the train, not the page: a passenger glimpses the wall through a window for a moment, so the one fact they need has to recur at the distance a glance covers. The same logic says a reader scrolling, a viewer entering a looping video mid-way, or someone flipping a magazine never sees your 'first' frame — so the key fact must be repeated at the interval of their attention, and the interval is measured, not felt.",
+        "howToApply": "On an Aperture property page, decide how far a visitor scrolls between seeing the address, the price and the enquiry button — then repeat that trio every two viewports (or keep it in a slim sticky bar). In a 9:16 listing video, put the property name and price in frame at every cut because most viewers join the loop in the middle. In the Magazine, treat the running head as the band: the property name on every spread, same position, same size."
+      },
+      "tags": [
+        "signage",
+        "wayfinding",
+        "helvetica",
+        "systems",
+        "modernism",
+        "milan"
+      ]
     }
   ]
 }
