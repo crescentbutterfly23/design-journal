@@ -19746,6 +19746,664 @@
         "modernism",
         "milan"
       ]
+    },
+    {
+      "date": "2026-10-26",
+      "source": "daily",
+      "kind": "site",
+      "site": {
+        "name": "FRAMA",
+        "url": "https://framacph.com"
+      },
+      "image": "images/2026-10-26-frama.png",
+      "category": "Luxury / lifestyle e-commerce",
+      "tagline": "A Copenhagen furniture and home-goods brand whose homepage is sorted by the rooms you live in, not by the catalogue you buy from.",
+      "summary": "FRAMA's homepage reads like a quiet showroom walk rather than a shop: full-bleed photographs of its own wooden apothecary-style store shelving carry tile titles set in plain white caps, a single product row sits on white with nothing but silhouettes, name and price, and the lower half alternates half-width interior photographs with centred 'A Guide:' headlines. The navigation does the commercial work (a mega-menu that includes a 'By Room' column and four room tiles linking to styling guides), so the page itself can stay almost entirely photographic and editorial. Caveat: the capture caught a shipping-destination modal over the hero — the site is best seen live.",
+      "whatWorks": [
+        "Room as the primary way in: Bathroom / Bedroom / Living Room / Kitchen tiles and a 'By Room' menu column each lead to a styling guide, so browsing starts from a space the buyer already pictures rather than a product taxonomy.",
+        "Tile titles set straight onto the photograph in plain white uppercase at the top-left, with a small outlined 'DISCOVER →' button bottom-left — no scrim, no card, the photo is the tile.",
+        "One product row only ('MOST POPULAR' + 'VIEW ALL →'), shot as cut-out silhouettes on pure white with name and variant stacked left and price flush right on the same baseline.",
+        "Editorial blocks alternate photo-left / text-right then text-left / photo-right at a 50/50 split, each with one centred serif-free headline and one small outlined button — the zig-zag gives rhythm without adding a single decorative element.",
+        "Every image carries a thin caption bar beneath it (label left, underlined action right — 'Dining Essentials … DISCOVER', 'Shelf Library Configurator … CUSTOMIZE'), so the call to action lives in the caption, not on the picture.",
+        "Footer is three short link columns plus a single centred CONNECT line, with a whole 'Professionals' column (image bank, 2D/3D files, contract cases) treating trade buyers as a first-class audience."
+      ],
+      "sections": [
+        {
+          "name": "Announcement bar + header",
+          "notes": "A black strip carries one logistics line (order-by date for Christmas delivery); below it a thin white header: small FRAMA wordmark left, five plain text links (Shop, Inspiration, Stories, Visit, The Gift Shop) and utilities right. Nothing is bold or coloured — the header recedes so the photography owns the first screen."
+        },
+        {
+          "name": "Hero — The Gift Shop",
+          "notes": "A full-width, near-full-height photograph of dark wooden shop fittings with 'THE GIFT SHOP' set in large white caps top-left and a small outlined 'DISCOVER →' bottom-left. The seasonal campaign is the hero, but it's shot in the brand's own store rather than a studio set, so it reads as a place, not a promotion."
+        },
+        {
+          "name": "Split promo tiles",
+          "notes": "Two equal half-width photographs — 'SMALL GESTURES' (rows of bottles and ceramics on apothecary shelves) and 'GIFT BOXES' (stacked boxes on the counter) — repeating the hero's exact type and button pattern. Same location, same light, so the three tiles feel like one continuous room."
+        },
+        {
+          "name": "Most Popular",
+          "notes": "The only product grid on the page: generous white space, three or four silhouetted objects (chair, plates, towel set) with name/variant left and price right on one line. Because it's a single row, it reads as a curated shelf rather than a catalogue dump; 'VIEW ALL →' is the exit for anyone who wants the grid."
+        },
+        {
+          "name": "Guides (zig-zag)",
+          "notes": "'A Guide: How to Decorate Your Dining Room' and 'A Guide: How to Build Your Shelf Library System' sit as 50/50 photo-and-text pairs that swap sides, each headline centred in medium-weight sans with one outlined 'READ GUIDE' button. The interior shots under them carry caption bars that point to a shop edit ('Dining Essentials') and a tool ('Shelf Library Configurator — CUSTOMIZE'), so content and commerce are joined at the caption."
+        },
+        {
+          "name": "Footer",
+          "notes": "Three narrow uppercase-headed columns — Customer Care, Info, Professionals — then a centred single line of social links and a tiny legal line. The Professionals column (image bank, 2D/3D files, material guide, contract cases) quietly serves architects and specifiers without cluttering the consumer page."
+        }
+      ],
+      "principle": {
+        "title": "Sort the browse by the rooms people live in, and put a guide behind each one",
+        "explanation": "Category menus mirror how the seller stocks things; rooms mirror how the buyer imagines them. FRAMA lets the nav and four room tiles carry that idea and backs each room with a styling guide, so the first click is into a picture of a life rather than a list of SKUs — and the guide then hands off to the shop through a caption-bar link instead of a hard sell.",
+        "howToApply": "On a property page or Power Pack spread, organise the photo set and copy by room (Kitchen, Main suite, Garden) with a one-line caption under each image that names the room on the left and the next action on the right ('Kitchen — see the floorplan'); keep the action in the caption bar, never stamped on the photograph, and keep one outlined button style across every section."
+      },
+      "tags": [
+        "navigation",
+        "e-commerce",
+        "editorial",
+        "photography",
+        "layout",
+        "luxury"
+      ]
+    },
+    {
+      "date": "2026-10-26",
+      "source": "daily",
+      "kind": "ad",
+      "site": {
+        "name": "British Airways — 'Windows' (digital & print OOH)",
+        "url": "https://lovethework.com/work-awards/campaigns/windows-1620060"
+      },
+      "image": "images/2026-10-26-ad-british-airways.jpg",
+      "category": "Digital + print OOH (static and animated billboards)",
+      "tagline": "Reverses the camera: instead of the view from the window, every board shows a real passenger's face looking out of it, with no copy and only part of the logo.",
+      "when": "Launched 28 March 2024 (UK, 324 sites incl. Piccadilly Circus); Gold Lion, Cannes 2024",
+      "summary": "Uncommon Creative Studio and photographer Christopher Anderson flew on real BA flights to photograph passengers at their windows, then set those faces into a white aircraft fuselage whose row of portholes is the whole layout. There is no headline, no offer and no CTA; the cropped 'BRITIS…' wordmark running off the edge does the attribution. The digital versions add one small motion — a head turns, a hand waves — so the boards feel alive without becoming a video ad.",
+      "whatWorks": [
+        "Reverse the expected shot: everyone photographs the view from the window, so the ad photographs the person looking at it — the emotion is the product.",
+        "The format is the frame: the billboard becomes a slice of fuselage, and the portholes are the only image areas, so the layout explains itself at a glance from across a junction.",
+        "One face lit, the rest dim: a single occupied window in a row of empty ones gives the eye exactly one place to land.",
+        "Logo cropped to 'BRITIS…' — the brand trusts its own wordmark and livery enough to run it off the edge, which reads as confidence and makes the board look bigger than its frame.",
+        "Real people, real flights, documentary photographer — the expressions are caught, not cast, which is why they read as wonder rather than performance.",
+        "Digital motion kept to one gesture (a head turn, a wave) so the static and animated versions work equally well."
+      ],
+      "sections": [
+        {
+          "name": "Hook",
+          "notes": "A human face peering out of a porthole at billboard scale, in a street full of traffic — you look because someone on the board appears to be looking back. On digital sites the face moves slightly, which is enough to catch a passing eye."
+        },
+        {
+          "name": "Message",
+          "notes": "There are no words. The message — flying is still wonderful, and BA is where you feel it — is carried entirely by expression: a baby on her first flight, a man pressed close to the glass. Leaving the copy out forces the viewer to supply the feeling themselves."
+        },
+        {
+          "name": "Visual / hero",
+          "notes": "The white fuselage, the portholes and the navy BA serif cropped across the bottom are the brand's own aircraft livery used as the layout grid. One window is occupied and the rest show only sky-tinted glass, so the composition is all restraint and one focal point."
+        },
+        {
+          "name": "CTA / attribution",
+          "notes": "No URL, no fares, no 'book now'. Attribution comes from the partial wordmark and the livery alone — a deliberate brand-building move that only works because the assets are so recognisable; it's the opposite of a direct-response board."
+        }
+      ],
+      "principle": {
+        "title": "Photograph the buyer's face, not the view they're buying",
+        "explanation": "Every category has its default shot — the window view for an airline, the wide living room for a house. Turning the camera around to the person experiencing it shows the emotional result instead of the feature, and because nobody else in the category does it, it's instantly ownable. The brand frame (fuselage, portholes, livery) keeps it attributable without a line of copy.",
+        "howToApply": "For a listing campaign or 'Just Sold' post, add one frame shot from outside looking in — the owner at the kitchen window, a child on the window seat — set inside a frame built from the brand's own shapes (the Aperture keyline, the window of the property itself), with no headline and the logo cropped confidently at the edge; use it as the one emotional image in a set otherwise made of honest room photographs."
+      },
+      "tags": [
+        "ooh",
+        "photography",
+        "no-copy",
+        "brand",
+        "emotion",
+        "layout"
+      ]
+    },
+    {
+      "date": "2026-10-26",
+      "source": "daily",
+      "kind": "designer",
+      "site": {
+        "name": "Graphic Thought Facility",
+        "url": "https://graphicthoughtfacility.com/about/profile/"
+      },
+      "image": "images/2026-10-26-designer-graphic-thought-facility.jpg",
+      "category": "Legendary studio · British production-led graphic design (identity, exhibition, publishing)",
+      "when": "Founded 1990, London · British (Paul Neale, Andy Stevens, Nigel Robinson; Huw Morgan joined 1996)",
+      "tagline": "The London studio that starts at the printer's and the supplier's sample drawer, and builds systems clients can edit without breaking.",
+      "summary": "Graphic Thought Facility was founded in 1990 by Royal College of Art graduates Paul Neale, Nigel Robinson and Andy Stevens; Huw Morgan replaced Robinson and is now one of three hands-on directors running a deliberately small studio of around seven designers. Its work for Habitat, the Science Museum, Tate, the Design Museum, Frieze (identity from 2002 and a photographic campaign every year after) and Kvadrat is known for unusual materials and production methods used to make ordinary information clear. In 2008 the Art Institute of Chicago gave GTF its first exhibition devoted to a single graphic design studio, titled 'Resourceful Design'.",
+      "whatWorks": [
+        "Work backwards from production: find out what the press, the paper and the finishing can do (sheet size, colours, the printer working in sixteens) and let that shape the idea instead of decorating it.",
+        "Keep a sample habit: collect suppliers' swatches, directories and odd processes (lenticulars, embossing, NCR sets, magnetic ink, vacuum-forming) so the material palette is bigger than the software's.",
+        "Design 'political solutions' — systems a client can change, re-order or add to without damaging the design, because content will move after you leave.",
+        "Prefer systems that run themselves: set the method so each new piece is generated by the rule rather than redrawn by hand.",
+        "Make the constraint visible: one colour, a silkscreen, a single repeated device — limits shown openly read as intent, not economy.",
+        "Stay small and hands-on: directors design, so the size of the studio is set by what the partners can personally touch."
+      ],
+      "sections": [
+        {
+          "name": "How the studio is structured",
+          "notes": "Three directors (Neale, Stevens, Morgan) co-own and work on the projects themselves, with a small team (five people in 2001, about seven designers plus a studio manager today). They openly accept that not delegating caps the studio's size, and they choose that trade over growth. Partners lean different ways — Stevens toward 'blue sky' concepts, Neale toward production — so each job gets both pulls."
+        },
+        {
+          "name": "How they take on work",
+          "notes": "They screen briefs early for 'jobs with potential' versus 'jobs that were fundamentally flawed', and favour clients who are department heads able to champion the work internally and who want to be physically involved. Relationships run long — Habitat, the Science Museum and Frieze each lasted years — and for larger jobs they join or assemble teams with architects, writers and digital specialists."
+        },
+        {
+          "name": "Signature method — production first",
+          "notes": "Neale's stated habit is 'working backwards from production to create something': visit the printer, see the machines, learn what a process does cheaply, then build the idea on it. Examples: stretching two colours through the printer's sixteen-page signatures on a Booth-Clibborn book, an embossed pattern added to a Saatchi catalogue 'just for richness', one-colour silkscreen made to look rich on a tight budget, and Frieze's identity carried by a photographic campaign shot in Regent's Park each year instead of new graphics."
+        },
+        {
+          "name": "What holds it together",
+          "notes": "Systems with visible rules — 'ideas that design themselves' — combined with plain clarity ('playing the straight card': legible captions, sensible layouts) and a willingness to break the system's own logic when content needs it. Their stated principles are clarity, simplicity, and giving practical needs and emotional response 'equal consideration'."
+        }
+      ],
+      "principle": {
+        "title": "Build in the edit the client will make after you've gone",
+        "explanation": "GTF calls these 'political solutions': a design is only finished if it survives the client changing the content. Systems that anticipate the edit — a rule for what happens when a line runs long, a picture is swapped, a section is added — keep their quality without the designer in the room, which is what makes the work last for years.",
+        "howToApply": "For every Aperture template, list the three edits an agent or coordinator is most likely to make (longer address, swapped hero photo, an extra bullet) and design the outcome of each in advance — a fixed text box with a defined cut rule, a crop ratio every photo must meet, a feature grid that works with four or six items — then test the master by actually making those edits before handing it over."
+      },
+      "tags": [
+        "studio",
+        "process",
+        "production",
+        "systems",
+        "print",
+        "materials"
+      ]
+    },
+    {
+      "date": "2026-11-02",
+      "source": "daily",
+      "kind": "site",
+      "site": {
+        "name": "Cursor",
+        "url": "https://cursor.com"
+      },
+      "image": "images/2026-11-02-cursor.png",
+      "category": "Developer tool",
+      "tagline": "An AI coding tool that sets its product windows on top of soft landscape paintings instead of neon gradients.",
+      "summary": "Cursor's homepage is a long run of real product windows, each one placed on a warm off-white ground or set over a muted landscape painting. Developer tools usually use dark mode and glowing gradients, so the calm, gallery-like ground makes Cursor stand apart and makes the UI look like the most precise thing on the page. Every section follows the same pattern: one short heading in dark ink, a grey sentence that continues it, one orange link, and one working product shot. The caveat is length. Sixteen sections in a row is a lot, and the middle sections start to feel the same.",
+      "whatWorks": [
+        "Product windows sit over fine-art landscape paintings, so the background has texture without fighting the UI",
+        "Each heading is one dark line followed by a grey sentence in the same paragraph, so the subhead reads as part of the heading",
+        "One accent colour: orange is used only for text links ('Download Grok Bot →'), never for fills",
+        "Each section's demo shows the product mid-task ('In Progress', 'Ready for Review', 'Working' badges), not a blank screen",
+        "Proof comes from named people with small circular headshots, not a wall of logos",
+        "The changelog and research posts sit on the homepage, so the page shows the company is still shipping"
+      ],
+      "sections": [
+        {
+          "name": "Hero",
+          "notes": "One sentence of positioning ('your coding agent for building ambitious software'), three CTAs, then a full-width desktop-and-CLI composite over a painted lake scene. The screenshot shows tasks moving between states, so the product is shown working."
+        },
+        {
+          "name": "Logo strip + agent intro",
+          "notes": "A single monochrome row of customer marks (Stripe, Figma, Ramp, Adobe), then the first two-column block: product window on the left, a short dark/grey heading on the right."
+        },
+        {
+          "name": "Feature runs (Mission Control, cloud agents, integrations, AI teammates)",
+          "notes": "The same layout repeats, with the image side alternating. Each block is a tinted panel holding a product window that overlaps a painting edge, a two-tone heading, and one orange link. Repeating the layout makes the page easy to scan; switching the image side keeps it from feeling mechanical."
+        },
+        {
+          "name": "Testimonials",
+          "notes": "'The new way to build software' over a 3×2 grid of plain quote cards with tiny headshots and well-known names. There is no carousel, and no card is styled more loudly than the rest."
+        },
+        {
+          "name": "Models, fleets, enterprise",
+          "notes": "Three short cards in a row (model picker, agent fleet, enterprise). The model picker is a real dropdown mockup, not a list of logos."
+        },
+        {
+          "name": "Changelog + research + careers",
+          "notes": "Dated changelog cards and blog cards with read times show recent activity. The careers block reframes the company as 'an applied research team'."
+        },
+        {
+          "name": "Closing CTA + footer",
+          "notes": "A large 'Try Cursor now.' with a single download button, then five quiet link columns, a compliance line (SOC 2 / ISO) and a language switcher."
+        }
+      ],
+      "principle": {
+        "title": "Set the interface on a painting, not a gradient",
+        "explanation": "Most software marketing places screenshots on generated gradients, which all look alike and compete with the UI's own colours. A soft, low-contrast painted or photographic ground gives the page warmth and depth, and the crisp UI becomes the sharpest thing in view.",
+        "howToApply": "For a product or tool page, put each UI shot on a muted, textured image (a desaturated landscape or a material close-up), let the window overlap the image's edge, and keep accent colour for links only."
+      },
+      "tags": [
+        "developer-tool",
+        "product-shots",
+        "background",
+        "restraint",
+        "layout"
+      ]
+    },
+    {
+      "date": "2026-11-02",
+      "source": "daily",
+      "kind": "ad",
+      "site": {
+        "name": "Airbnb — 'Get an Airbnb' (animated 15s social/TV spots)",
+        "url": "https://www.ispot.tv/ad/6RU8/airbnb-get-an-airbnb-pool-song-by-kelis"
+      },
+      "image": "images/2026-11-02-ad-airbnb.png",
+      "category": "Animated social / TV spot (15s)",
+      "tagline": "A cut-away miniature hotel room, packed with other people, makes the case for a place of your own without a single listing photo.",
+      "when": "Launched August 2023 (US & Canada, then the UK and other markets); made in-house, animated by BUCK; the format ran into 2024",
+      "summary": "Each 15-second spot opens on a cut-away diorama of a hotel: a twin room with one person doing yoga, another sprawled on a bed and another hovering by the window, or a pool full of other people's kids. A voiceover names the traveller ('If you're finally ready to take a trip without the kids…') and the hotel problem, then the film cuts to a blank warm-grey card that says 'Get an airbnb.' The miniature style does the arguing: you can see how crowded the room is at a glance, and the warm, toy-like look keeps the dig at hotels from feeling mean.",
+      "whatWorks": [
+        "One cut-away room shows the whole problem at once: no camera moves, no listing photography",
+        "Each spot is written for one type of traveller (parents off duty, close friends, a group), so one idea runs in many versions",
+        "The voiceover sets up the problem and the end card gives the answer, so the brand line arrives as the conclusion",
+        "End card is three words in the brand typeface on warm grey, with no logo lockup, URL or offer",
+        "Stylised 3D figures (BUCK) let the ad mock hotels without real-world guests to take offence"
+      ],
+      "sections": [
+        {
+          "name": "Hook",
+          "notes": "Opens on a dollhouse-style cut-away. The isometric view and toy-like figures are unusual enough to stop the scroll, and you can count the strangers in the room in under a second."
+        },
+        {
+          "name": "Message / headline",
+          "notes": "The voiceover names a traveller and that traveller's frustration ('…why stay at a hotel with more kids?'). The comparison is said out loud, but the picture has already made it."
+        },
+        {
+          "name": "Visual / hero",
+          "notes": "Hotel clichés rendered in miniature: twin beds, maroon throws, an AC unit under the window, a coffee maker. The diorama sits on a seamless light-grey sweep, so nothing distracts from the room."
+        },
+        {
+          "name": "CTA",
+          "notes": "A plain card reading 'Get an airbnb.' in Airbnb Cereal on warm grey, with nothing else. The line works as both the call to action and the campaign name."
+        }
+      ],
+      "principle": {
+        "title": "Build the problem as a miniature, and let the viewer count it",
+        "explanation": "A cut-away diorama shows space, crowding and clutter at a glance in a way a live-action shot or a sentence can't. It turns a comparative claim ('more space') into something viewers check for themselves, and the toy-like look keeps a competitive dig friendly.",
+        "howToApply": "When the selling point is space, privacy or layout, show the alternative as a cut-away or isometric scene with the pain point visible in one frame, then end on a bare card with the brand line and nothing else."
+      },
+      "tags": [
+        "animation",
+        "comparison",
+        "storytelling",
+        "end-card",
+        "travel"
+      ]
+    },
+    {
+      "date": "2026-11-02",
+      "source": "daily",
+      "kind": "designer",
+      "site": {
+        "name": "Tomoko Miho",
+        "url": "https://en.wikipedia.org/wiki/Tomoko_Miho"
+      },
+      "image": "images/2026-11-02-designer-tomoko-miho.png",
+      "category": "American modernism / Swiss-influenced corporate design",
+      "when": "1931–2012 · Japanese-American",
+      "tagline": "Made architecture posters that convey a building's light and material instead of picturing the building.",
+      "summary": "Tomoko Miho trained in industrial design at Art Center and was hired on the spot by Irving Harper at George Nelson Associates, where she went on to lead graphics. Her Herman Miller catalogues set the template furniture catalogues still follow. At the Center for Advanced Research in Design she made the 1967 'Great Architecture in Chicago' poster, silkscreened on silver aluminised paper, which is now in MoMA's collection. She later ran Tomoko Miho Design in New York for clients including MoMA, the Smithsonian and Aveda, and received the AIGA Medal in 1993.",
+      "whatWorks": [
+        "Pick the paper or material that behaves like the subject (mirror paper for curtain-wall towers, translucent stock for an open-plan system)",
+        "Silhouette products on white, or stack them as graphic shapes, so a catalogue is both a clear spec sheet and a sculpture",
+        "Treat white space as a surface to tend inch by inch, not as gaps left over",
+        "Check every line and number obsessively; Lance Wyman says she caught the errors he planted to test her",
+        "Pair her restraint with a bolder collaborator and let the contrast do the work (her Penn Station signage with Wyman)"
+      ],
+      "sections": [
+        {
+          "name": "How she begins",
+          "notes": "She starts from a physical property of the subject rather than its image: how Chicago's glass towers reflect light, or how Ethospace walls open up space. The question is what the thing does, not what it looks like."
+        },
+        {
+          "name": "Core method",
+          "notes": "She balances text, image, background, foreground and material until the layout looks like it could only have been made one way. Her training mixed European modernist grids with a Japanese sense of flat spatial planes, so empty space carries as much weight as type."
+        },
+        {
+          "name": "Signature technique",
+          "notes": "She makes the material carry the message: silver aluminised paper that mirrors the viewer as the buildings mirror the sky, layered translucent stocks, and the Omniplan mark, which is completely flat yet reads as convex or concave. John Massey called her a 'master of the dramatic understatement'."
+        },
+        {
+          "name": "Decision rules / philosophy",
+          "notes": "A design is right when it feels inevitable. Detail and accuracy are a discipline, not a final polish. Her method was to understate one strong idea rather than illustrate several."
+        }
+      ],
+      "principle": {
+        "title": "Choose the material that behaves like the subject",
+        "explanation": "Miho conveyed architecture by printing on paper that reflects, which is what the buildings do. When the material makes the point, the layout can stay quiet, and viewers experience the idea instead of just reading about it.",
+        "howToApply": "Before laying out a property piece, name one physical quality of the place (light, water, stone, glass) and find a stock, finish or treatment that echoes it, such as a pearl or metallic spot, an uncoated stone-feel paper, or a vellum overlay. Then cut the layout back until that one move is the whole piece."
+      },
+      "tags": [
+        "process",
+        "materials",
+        "print",
+        "modernism",
+        "restraint"
+      ]
+    },
+    {
+      "date": "2026-11-09",
+      "source": "daily",
+      "kind": "site",
+      "site": {
+        "name": "Serpentine Galleries",
+        "url": "https://www.serpentinegalleries.org"
+      },
+      "image": "images/2026-11-09-serpentine-galleries.png",
+      "category": "Cultural institution",
+      "tagline": "A free London gallery whose homepage runs on one condensed all-caps voice, one loud teal, and cards that read like wall labels.",
+      "summary": "Serpentine's site (identity by Hingston Studio, design by The Unloved) holds a whole institution — two venues, exhibitions, talks, a shop, a café, donations — on a handful of repeated parts: a tall condensed grotesk in capitals for every section title, a small bookish serif for every sentence, and plain white rectangular buttons. The page reads as a sequence of signs rather than a stack of widgets, and the visit block is the one moment of colour, so the eye lands on it. Caveat: the lower promo panels are flat black slabs that can look empty when their images don't load (as in this capture).",
+      "whatWorks": [
+        "Two type voices with fixed jobs: condensed caps for headings and calls to action, a small serif for every sentence and address — no third style anywhere.",
+        "Event cards stack metadata like a gallery wall label: italic category, title, venue, dates, price, one-sentence blurb, 'Read more +'.",
+        "'FREE' is printed on the card in the same caps as the dates, so the price is a fact, not a promo badge.",
+        "One saturated teal field is spent on 'Plan your free visit' — the practical block gets the only colour on the page.",
+        "A tiny drawn motif (three hand-drawn arrows) stands in for an illustration and carries the brand's line weight into the layout.",
+        "Image corners are cut asymmetrically (one rounded corner), a quiet signature that repeats on every thumbnail."
+      ],
+      "sections": [
+        {
+          "name": "Header & notice bar",
+          "notes": "Notched SERPENTINE wordmark left, 'What's On' and 'Plan your free visit' as the only top-level text links, and a white 'Book tickets' button. A one-line operational notice (walk-up times for the current show) sits above it — the first thing you learn is when you can get in."
+        },
+        {
+          "name": "Hero carousel",
+          "notes": "Full-bleed artwork image with the exhibition title set huge in white condensed caps directly on the picture and a single date line underneath ('Until 10 January'). Slides mix exhibitions with the shop and café, each with a one-line verb label."
+        },
+        {
+          "name": "What's On",
+          "notes": "Hairline rule, then 'WHAT'S ON' in big caps with a one-line serif intro set beside it at baseline, 'VIEW ALL' and thin arrows on the right. Cards in a horizontal row: landscape image, italic category, sans title, grey sans metadata (venue, dates, price), serif blurb. Exhibitions, a ticketed night and an access session all use the same card."
+        },
+        {
+          "name": "Plan your free visit",
+          "notes": "The one coloured band: teal field, black condensed headline, three drawn arrows, a short serif line and a white READ MORE button. On the right, two venue cards (South, North) with photo, underlined venue name, address and hours — the practical answer is on the homepage, not behind a click."
+        },
+        {
+          "name": "Support, food, shop, reader, guide",
+          "notes": "A run of identical wide panels — image or black field, white caps headline, one sentence, one white button (Donate today, Book a table, Browse products online, Find out more). Repetition makes five different asks read as one calm system."
+        },
+        {
+          "name": "Footer",
+          "notes": "Light grey field: wordmark, phone/email and both venues' hours in serif, social icons, then three short link columns (Support, Our History, About). Credits for the identity, design and build agencies sit on their own line at the bottom."
+        }
+      ],
+      "principle": {
+        "title": "Give each type style one job and never lend it out",
+        "explanation": "Serpentine uses condensed caps only for things you act on or navigate by (titles, buttons, labels) and the serif only for things you read (sentences, addresses). Because the roles never swap, a visitor learns the page's grammar in one scroll, and five very different asks — book, donate, eat, shop, read — feel like one institution.",
+        "howToApply": "On a property page or collection page, write down the two or three type styles and the single job of each (e.g. Archivo caps = headings and buttons; serif = descriptions and addresses; small caps grey = specs). Then audit every element against that list and fix anything set in a style that belongs to another job."
+      },
+      "tags": [
+        "typography",
+        "editorial",
+        "cultural",
+        "cards",
+        "color"
+      ]
+    },
+    {
+      "date": "2026-11-09",
+      "source": "daily",
+      "kind": "ad",
+      "site": {
+        "name": "LEGO — 'Is It Play You're Looking For?' (holiday film + Build to Give social)",
+        "url": "https://www.youtube.com/watch?v=j80laKb6cR4"
+      },
+      "image": "images/2026-11-09-ad-lego.png",
+      "category": "Holiday film / YouTube + social",
+      "tagline": "A whole living room taken over by a 97,000-brick build, with the family on the floor inside it — the product is the set, not a prop.",
+      "when": "Launched 4 November 2025 (2025 holiday campaign; Build to Give ran 11 Nov – 31 Dec 2025)",
+      "summary": "LEGO's 2025 holiday film follows Eddie, 12, who has drifted from family play; his younger sister clicks one brick and a choir of 220+ minifigures (Darth Vader, Glinda, Spider-Man and co.) sings a rewritten Lionel Richie 'Hello' to pull him back. The key still shows the payoff: an ordinary, warmly lit living room completely overgrown with a real brick build, every family member on the floor playing. It works because the scale of the build is the argument — you see the hours of play rather than being told about them — and the song gives the campaign a line people already know how to hum.",
+      "whatWorks": [
+        "The hook is a borrowed line everyone can finish ('Hello, is it…'), so the campaign name works as a lyric and a question at once.",
+        "The product is shown at room scale, built for real (97,000 bricks), so the still reads as a place you could walk into, not a render.",
+        "The cast sits on the floor at play height — the camera stays at the family's eye level, which is where the product lives.",
+        "The story's tension (a kid who's 'too old' for play) names the real objection buyers have about tweens, then answers it.",
+        "Licensed characters appear as a crowd, not a single hero, so every fan finds their figure without the ad becoming a franchise ad.",
+        "A participation tail (#BuildToGive heart builds that trigger set donations) gives the social cut-downs something to ask for."
+      ],
+      "sections": [
+        {
+          "name": "Hook",
+          "notes": "A sulking older kid alone in his room versus a glowing living room downstairs — the contrast sets up the problem before a line is sung. The familiar 'Hello' opening does the rest of the stopping."
+        },
+        {
+          "name": "Message / headline",
+          "notes": "'Is it play you're looking for?' — a pun on a song lyric that also asks parents the real question. The film's message: play is family time, and nobody is too old for it."
+        },
+        {
+          "name": "Visual / hero",
+          "notes": "The key still: a cosy, real-looking living room (Christmas tree, brick fireplace, lamps) overrun by towers, rails and a minifigure crowd, with parents and three children all at floor level inside it. Warm practical light, no logo slapped on — the bricks are the branding."
+        },
+        {
+          "name": "CTA",
+          "notes": "Two asks in the rollout: shop the holiday sets, and build a LEGO heart and share it with #BuildToGive so LEGO donates sets to children in need — the social ask turns viewers into participants."
+        }
+      ],
+      "principle": {
+        "title": "Show the product at the scale of the life it changes",
+        "explanation": "A boxed set on a white background says what you buy; a room transformed by it says what you get. LEGO built the transformation for real and put the family inside it, so the hero image carries the benefit (hours together) without a headline.",
+        "howToApply": "For a listing ad, lead with the frame where the house visibly holds the life — the kitchen island set for eight, the terrace at dusk with people on it — rather than the empty facade. Pick the photo that shows the room in use at full scale, then let the headline stay short."
+      },
+      "tags": [
+        "holiday",
+        "film",
+        "scale",
+        "storytelling",
+        "social"
+      ]
+    },
+    {
+      "date": "2026-11-09",
+      "source": "daily",
+      "kind": "designer",
+      "site": {
+        "name": "Ruth Ansel",
+        "url": "https://en.wikipedia.org/wiki/Ruth_Ansel"
+      },
+      "image": "images/2026-11-09-designer-ruth-ansel.png",
+      "category": "Editorial art direction / magazines",
+      "when": "b. 1938 · American",
+      "tagline": "Co-art director of Harper's Bazaar at 25, then the first woman to art-direct The New York Times Magazine, House & Garden and Vanity Fair.",
+      "summary": "Ruth Ansel learned on the job under Marvin Israel at Harper's Bazaar, became co-art director with Bea Feitler in 1963, and made the April 1965 Avedon-edited 'pop' issue with its winking Jean Shrimpton cover. She went on to art-direct The New York Times Magazine, House & Garden and Vanity Fair, then opened her own studio in 1992 to design photography books. Her method is casting, scale and juxtaposition: pick the right photographer, then lay the pages out by hand at real size until the picture, not the layout, hits the reader. (Image: the Hall of Femmes monograph on her, CC BY-SA 4.0, Tioust / Wikimedia Commons.)",
+      "whatWorks": [
+        "Treat art direction as casting: match one photographer's way of seeing to one story, and never give one brief to two people with the same style.",
+        "Judge layouts at real size with physical prints, not as thumbnails — scale decisions only show at 1:1.",
+        "Break the format with scale: when a page is dull, blow the one image across the whole spread.",
+        "Put unlike things side by side (a raw documentary portfolio next to glossy fashion) so each sharpens the other.",
+        "When the photo can't carry the opener, add a borrowed visual world behind it (the comic-book space panel behind Shrimpton) rather than reshooting.",
+        "Keep the design quiet enough that readers react to the photograph, not to the layout."
+      ],
+      "sections": [
+        {
+          "name": "How she begins",
+          "notes": "With casting, not layout. Before any page exists she decides which photographer's eye fits this story at this moment, mixing established names with newcomers. She often made dummy layouts to show a photographer or editor the idea before the shoot."
+        },
+        {
+          "name": "Core method",
+          "notes": "Hand layout at real size: cutting and pasting actual prints on boards so she could feel scale and tension across a spread. She kept happy accidents that came out of this, and pushed each layout until it met Marvin Israel's standard of tension on the page."
+        },
+        {
+          "name": "Signature technique",
+          "notes": "Scale and juxtaposition. A routine handbag page became a full double-spread enlargement; the flat studio shot of Shrimpton in a space helmet got an enlarged comic-book panel matched in scale and colour behind it; Arbus and Frank portfolios ran against glossy fashion. Fashion and features were mixed rather than kept in separate sections."
+        },
+        {
+          "name": "Decision rules / philosophy",
+          "notes": "Reject the predictable choice; keep imperfections if they carry life; tie the work to its cultural moment; let the picture win over the layout. The good art director is almost invisible, and the reader should be provoked, not soothed."
+        }
+      ],
+      "principle": {
+        "title": "Cast the image before you design the page",
+        "explanation": "Ansel spent her effort upstream: choosing who makes the picture and what it should show. Once the right image exists, layout is mostly about scale and placement — giving it room and putting the right thing next to it. Most weak pages are a casting problem that layout is being asked to fix.",
+        "howToApply": "Before building a Magazine spread or a property page, pick the one photograph that carries the story and decide its scale first (full spread, full bleed). Then choose what sits opposite it for contrast — a detail against a wide view, a quiet interior against the view — and only then add type. If no photo can carry the opener, fix the photo choice instead of decorating the layout."
+      },
+      "tags": [
+        "editorial",
+        "art-direction",
+        "photography",
+        "scale",
+        "process"
+      ]
+    },
+    {
+      "date": "2026-11-16",
+      "source": "daily",
+      "kind": "site",
+      "site": {
+        "name": "Septime",
+        "url": "https://www.septime-charonne.fr/en"
+      },
+      "image": "images/2026-11-16-septime.png",
+      "category": "Restaurant / Hospitality",
+      "tagline": "A Michelin-starred Paris restaurant whose whole site is one black-and-white page that answers four questions: what it costs, how to book, when it's open, and whose wine is poured.",
+      "summary": "Septime's site is a single scroll set entirely in a monospaced face on white, with one greyscale kitchen photograph and a thin hand-drawn X marking each section. There is no 'our story', no gallery and no adjectives — the menu is two lines with prices, the booking block states the exact rule for getting a table, and the wine list is a run-on roster of growers. It works because the restaurant is famously hard to book, so the page's real job is to set expectations and route people to the right moment; the restraint reads as confidence rather than neglect. One caveat: the empty footer and repeated booking block feel unfinished on a second look.",
+      "whatWorks": [
+        "The booking block states the rule, not just a button: 'Reservations open every day at 10am for the next three weeks' sits directly above 'Book online'.",
+        "The menu is priced in two lines per service (tasting menu + wine pairing), so the cost question is answered before anyone clicks through.",
+        "One typeface (a monospace) at two or three sizes, black on white, carries the entire page — the hierarchy comes from spacing, not weight or colour.",
+        "A single repeated mark (a thin drawn X) opens every section, giving a long sparse page a rhythm without rules, boxes or cards.",
+        "The hero is one desaturated photograph of steel stockpots with the logo on a white card — the kitchen, not the plated food, is the brand image.",
+        "An 'OFFICIAL WEBSITE · septime-charonne.fr' strip at the very top quietly answers the reseller/scalper problem that hard-to-book restaurants have."
+      ],
+      "sections": [
+        {
+          "name": "Top strip + hero",
+          "notes": "A thin 'Official website' line, a Booking button and an FR toggle, then a full-bleed greyscale photo of kitchen pots with the wordmark on a small white card and a down-chevron. No headline or tagline — the name and the kitchen do the introduction."
+        },
+        {
+          "name": "Autumn menu",
+          "notes": "Under an X and a small caps-style label: 'Lunch' and 'Dinner', each with the tasting menu (5 or 7 steps) and the wine pairing, prices right-aligned on a dotted-leader logic. It reads like the printed card, and the seasonal title tells regulars the page is current."
+        },
+        {
+          "name": "Contacts & booking",
+          "notes": "Address (linked to a map), then the reservation rule in one sentence, a solid black 'Book online' button to Zenchef, and a gift-card line. The rule sentence does the conversion work: it tells people when to come back rather than letting them fail on a full calendar."
+        },
+        {
+          "name": "Opening times",
+          "notes": "Weekday lunch and dinner hours, then 'Closed Saturday and Sunday' set as its own short paragraph so the surprising fact is impossible to miss."
+        },
+        {
+          "name": "Les Vignerons",
+          "notes": "A centred block of winemakers' names run together like a credits roll. No descriptions — for the natural-wine crowd the names are the pitch, and the density contrasts with the airy sections above."
+        },
+        {
+          "name": "Booking repeat + footer",
+          "notes": "The booking rule and button repeat at the bottom with 'Thank you and see you soon!', then a near-empty footer. The repeat catches people who scrolled to the wine list; the footer is the one place the page feels unfinished."
+        }
+      ],
+      "principle": {
+        "title": "Publish the booking rule, not just the booking button",
+        "explanation": "When availability is scarce, a bare 'Book' button sends people into a full calendar and a dead end. Stating the rule — when slots open, how far ahead, what the minimum is — turns a failed attempt into a planned return, and filters out people who can't meet it before they get frustrated.",
+        "howToApply": "On any page with limited inventory (showings, open houses, consultations, launch events), put one plain sentence directly above the CTA that states when and how availability opens, e.g. 'Private showings are released every Monday at 9am for the following two weeks.' Repeat it with the CTA at the bottom of the page."
+      },
+      "tags": [
+        "hospitality",
+        "booking",
+        "restraint",
+        "typography",
+        "monospace",
+        "conversion"
+      ]
+    },
+    {
+      "date": "2026-11-16",
+      "source": "daily",
+      "kind": "ad",
+      "site": {
+        "name": "Guinness — 'LoVely' (OOH & DOOH)",
+        "url": "https://www.adsoftheworld.com/campaigns/lovely"
+      },
+      "image": "images/2026-11-16-ad-guinness-lovely.png",
+      "category": "Digital OOH / outdoor key visuals",
+      "tagline": "The pint glass, carrying the harp, stands in as the V of 'Lovely' — the product becomes a letter of the brand's oldest line.",
+      "when": "Launched 4 September 2026 (Ireland & GB OOH/DOOH, AMV BBDO; wider rollout to Africa and APAC to follow)",
+      "summary": "AMV BBDO compressed Guinness's 'Lovely Day for a Guinness' platform into one word, and then made the product part of the word: the dark glass with its harp forms the 'v' in 'Lovely', set in a light serif over candid, tightly cropped photography by Dan Burn-Forti and Peter Franklyn Banks. The line needs no explanation for anyone who knows the brand, and the visual works at a glance on a 6-sheet or a 48-sheet. Because the device is a single typographic swap, it travels across sponsorships (Electric Picnic, Premier League) without redesign.",
+      "whatWorks": [
+        "One word of copy, and the product is one of its letters — headline, packshot and logo collapse into a single read.",
+        "The photography is cropped tight on hands, bodies and the pint (a rugby hug, a festival lap), so the moment is human but anonymous and works in any market.",
+        "The wordmark sits mid-frame in a light serif, small relative to the panel, so the photograph carries the colour and the word reads as a caption to it.",
+        "The black pint is always the darkest, highest-contrast shape in the frame, so the 'v' is found instantly even on a busy street.",
+        "A tiny Guinness lock-up in the corner is the only branding — the pint already did the job."
+      ],
+      "sections": [
+        {
+          "name": "Hook",
+          "notes": "A dark pint held up against sky or a red rugby shirt — the silhouette of the glass is the stopping shape, and it's sitting inside a word."
+        },
+        {
+          "name": "Message / headline",
+          "notes": "'Lovely' alone. It trades on 'Lovely Day for a Guinness', a line people already complete in their heads, so the ad gets the whole sentence for the cost of one word."
+        },
+        {
+          "name": "Visual / hero",
+          "notes": "Candid, close-cropped real moments (festival grass, a rugby embrace, a hand raising a glass), shot warm and saturated. The pint is placed exactly where the 'v' falls in the type, so composition and typography were planned together."
+        },
+        {
+          "name": "CTA / sign-off",
+          "notes": "No explicit CTA — a small Guinness logo bottom-right. For a heritage brand on OOH, recognition is the action; the campaign platform name does the rest across social and sponsorships."
+        }
+      ],
+      "principle": {
+        "title": "Make the product one letter of the line",
+        "explanation": "When the hero object takes the place of a letter in the headline, the eye reads copy, product and brand in one pass instead of three. It also forces the photograph and the type to be composed together, which keeps the layout tight at every size.",
+        "howToApply": "For a listing ad or property social post, look for a word in the line whose letter can be replaced by a real shape in the photo (an arched doorway as an 'n', a pool as an 'o', a staircase as an 'E'), shoot or crop so that shape lands at the type's x-height, and cut every other word."
+      },
+      "tags": [
+        "ooh",
+        "typography",
+        "brand-assets",
+        "product-as-type",
+        "headline",
+        "beverage"
+      ]
+    },
+    {
+      "date": "2026-11-16",
+      "source": "daily",
+      "kind": "designer",
+      "site": {
+        "name": "Tibor Kalman",
+        "url": "https://en.wikipedia.org/wiki/Tibor_Kalman"
+      },
+      "category": "Editorial & identity / post-modern provocateur (M&Co, Colors)",
+      "when": "1949–1999 · Hungarian-born American",
+      "tagline": "Ran M&Co and edited Benetton's Colors as if design's job were to change what a thing says, not to make it look designed.",
+      "summary": "Kalman fled Budapest as a child in 1956, learned design on the job building Barnes & Noble's in-house identity, and in 1979 founded M&Co with Maira Kalman, Carol Bokuniewicz and Liz Trovato. The studio worked for Talking Heads, the Whitney, Isaac Mizrahi and Restaurant Florent, made deliberately 'undesigned' work from vernacular sources, and turned objects like clocks and watches into jokes about time. From 1991 he edited Colors for Benetton with Oliviero Toscani — themed issues on race, AIDS and consumption, printed in several languages, including the retouched 'what if' portraits of the Pope and Queen Elizabeth as other races. AIGA awarded him its medal posthumously in 1999, calling him the profession's 'moral compass'.",
+      "whatWorks": [
+        "Interrogate the brief's content before touching form: ask what the piece is actually saying and whether it should say something truer or stranger.",
+        "Raid the vernacular — menus, maps, stock photos, signage, Yellow Pages ads — when polish would make the message less believable.",
+        "Judge an idea by whether it's interesting, not whether it's beautiful; a plain layout with a surprising idea beats a refined layout with none.",
+        "Use one simple manipulation (a retouch, a swap, a missing number on a clock face) to make people re-see something familiar.",
+        "Choose clients and projects by what the work will do in the world; turn down work you wouldn't defend.",
+        "Hire curious generalists and let non-designers into the room — the best questions often come from people who don't know the conventions."
+      ],
+      "sections": [
+        {
+          "name": "How he began",
+          "notes": "Kalman started from content and audience, not style: what is this for, who is it for, and is the client's message even the right one? At M&Co a project often began by rewriting what the client wanted to say — Florent's ads became maps, weather reports and diner trivia rather than food shots."
+        },
+        {
+          "name": "Core method",
+          "notes": "Run the studio like an argument. He called himself a creative director more than a stylist; ideas were pitched, attacked and kept only if they were genuinely interesting. Form was then pulled from ordinary sources (vernacular type, stock imagery, everyday objects) so that the idea, not the finish, carried the piece."
+        },
+        {
+          "name": "Signature technique",
+          "notes": "The single, plain manipulation of something familiar: a clock with its numbers piled at the bottom, a watch with no numbers, a world leader retouched into another race on a Colors page. One change, executed flatly, so the viewer does the thinking."
+        },
+        {
+          "name": "Decision rules / philosophy",
+          "notes": "Good design must be a benefit to everyday life and should be used to raise awareness; slick corporate modernism was suspect because it made every message look equally credible. If a piece was merely tasteful, it had failed. Colors' themed issues show the rule at scale — choose the subject that matters, then design as little as needed to make it land."
+        }
+      ],
+      "principle": {
+        "title": "Change what it says before you change how it looks",
+        "explanation": "Most briefs arrive with the message already fixed and ask only for styling, which caps the result at 'nicely designed'. Kalman's work shows that the biggest lever is editorial: reframe the content, and a plain, even vernacular, execution becomes more persuasive than polish.",
+        "howToApply": "Before opening Figma on a listing piece, write two alternative angles for what it should say (e.g. 'what the morning light does in this house' instead of '4 bed, 3 bath'). Pick the one a buyer would remember, then design it with the plainest layout that delivers that line."
+      },
+      "tags": [
+        "editorial",
+        "process",
+        "vernacular",
+        "concepting",
+        "social-responsibility",
+        "studio-practice"
+      ]
     }
   ]
 }
