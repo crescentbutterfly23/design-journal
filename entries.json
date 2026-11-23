@@ -20404,6 +20404,176 @@
         "social-responsibility",
         "studio-practice"
       ]
+    },
+    {
+      "date": "2026-11-23",
+      "source": "daily",
+      "kind": "site",
+      "site": {
+        "name": "Apartamento",
+        "url": "https://www.apartamentomagazine.com/"
+      },
+      "image": "images/2026-11-23-apartamento.png",
+      "category": "Editorial / independent publisher shop",
+      "tagline": "An interiors magazine's home page that sells the new issue with a roll call of who is in it, not a line about what it is.",
+      "summary": "Apartamento's site is a shop, a story feed and a membership pitch stacked in four plain bands, and it works because almost nothing on it is generic. The hero is a flat field of saturated yellow, a geometric sans title with the magazine name in italic, the tilted cover, and in place of a tagline a list of every person in the issue. Below it the covers sit at their real sizes, every story credits its photographer as well as its writer, and the membership offer is a short bulleted list with the key words in bold. The caveat: a newsletter modal fires on load and covers the hero until you close it, which spends the page's best moment on an interruption.",
+      "whatWorks": [
+        "The hero body copy is a list of contributor names (artists, chefs, architects, a skateboarder): specific names do the work an adjective like 'inspiring' never could",
+        "One flat, fully saturated colour band per section (yellow hero, pale sky-blue strip and membership band, black footer) gives a long page clear chapters without dividers or cards",
+        "Two typefaces with fixed jobs: a classic serif for the section heads ('Latest releases', 'Latest stories') over a hairline rule, a geometric sans for everything else",
+        "Every story card carries a red byline naming the writer AND the photographer, so the imagery is credited like journalism, not decoration",
+        "One button style across the whole page (a thin outlined pill in a small serif): 'Out now', 'Add to basket', 'Read more', 'Join today' all look the same, so nothing shouts",
+        "The footer routes contact by intent (customer service, general, wholesale, advertising), each with its own address, and adds a hand-drawn 'Apartamento Club' stamp as the one piece of play"
+      ],
+      "sections": [
+        {
+          "name": "Header + announcement strip",
+          "notes": "Lowercase nav split either side of a centred serif wordmark (shop, membership, stories | archive, sign in, cart, search). A thin sky-blue strip carries the one commercial message (free shipping over €100, free tote with membership) so the hero doesn't have to."
+        },
+        {
+          "name": "Hero: the new issue",
+          "notes": "Full-width saturated yellow field. Left: 'Apartamento' in italic and 'magazine issue #38' in a large geometric sans, then a paragraph listing everyone featured plus the named essays and illustrators, and an outlined 'OUT NOW' pill. Right: a 3D cover render tilted on its edge so you see the printed spine. The specificity of the names is the pitch."
+        },
+        {
+          "name": "Latest releases",
+          "notes": "Centred serif heading over a hairline rule, then five products in a row: the magazine and four books. Covers keep their own sizes and proportions, bottom-aligned on one line, with a small blue 'NEW!' tag, title, price in euros and a quiet outlined 'Add to basket'. A small underlined 'View all products' closes the block instead of a big button."
+        },
+        {
+          "name": "Latest stories",
+          "notes": "Same heading treatment. Three cards with honest documentary photographs (a black-and-white portrait at home, the launch dinner table, a candle on a sill), a red byline crediting writer and photographer, a centred title and a two-line excerpt cut mid-sentence with an ellipsis, then 'Read more'. It reads like a magazine contents page, not a blog grid."
+        },
+        {
+          "name": "Membership",
+          "notes": "A full-bleed pale-blue band: big sans 'Become a member!', a five-line bullet list with the operative words in bold (Latest issue, Unlimited digital access to every issue, 10% discount, FREE tote, 60-day MUBI trial), one outlined 'JOIN TODAY'. On the right, the real tote bag with the issue tucked into it: the offer shown as an object you'd actually receive."
+        },
+        {
+          "name": "Footer",
+          "notes": "Black band. A round hand-drawn 'Apartamento Club' stamp with its own 'Become a member!' button, the wordmark with the Barcelona address and phone, four contact lines each routed to its own inbox, a newsletter field, and a short About paragraph. Links in yellow pick the hero colour back up."
+        }
+      ],
+      "principle": {
+        "title": "Let the names do the selling",
+        "explanation": "Apartamento never says the issue is inspiring or influential on the home page; it lists who is in it, and each name is a small piece of proof a reader can check. A roll of real specifics (people, places, makers, dates) is more persuasive than any adjective because it can't be written about anything else.",
+        "howToApply": "On a listing page, collection page or magazine opener, replace the descriptive tagline under the headline with a short roll call of real names: the architect, the builder, the street, the year, the school district, the stone or timber used. Keep it to one paragraph of plain sans, and cut any word that could describe a different house."
+      },
+      "tags": [
+        "editorial",
+        "copywriting",
+        "color",
+        "typography",
+        "e-commerce",
+        "membership"
+      ]
+    },
+    {
+      "date": "2026-11-23",
+      "source": "daily",
+      "kind": "ad",
+      "site": {
+        "name": "Loud! OOH — 'Same billboard. Half the price.' (paired 48-sheet billboards)",
+        "url": "https://www.adsoftheworld.com/campaigns/we-didn-t-write-about-billboard-advertising-costs-we-put-them-on-a-billboard"
+      },
+      "image": "images/2026-11-23-ad-loud-ooh.jpg",
+      "category": "Outdoor / 48-sheet billboard pair",
+      "tagline": "Two neighbouring billboards argue with each other: the left quotes a price, the right answers with half of it.",
+      "when": "Summer 2026: ran on York Street, Leeds, as the launch of the agency (the fine print dates the competitor quote to May 2026; published on Ads of the World in July 2026)",
+      "summary": "A new Leeds and London outdoor agency, Loud! OOH, launched by buying two side-by-side 48-sheets and turning them into one sentence. The left board is a black quote card ('I was quoted £650 for this billboard' with an arrow pointing right); the right board tears through to the logo and answers 'Same billboard. Half the price.' The medium proves the claim about itself, the price is a real number, and the site was chosen for a bus stop where people stand long enough to read both. One honest caveat: the fine print says the quote was £638, so the headline rounds up.",
+      "whatWorks": [
+        "Two adjacent sites used as one call-and-response, with an arrow on the first board pointing the eye at the answer",
+        "A real price in the headline. '£650' is specific enough to be believed and to be checked, which is the whole point",
+        "The thing being sold is the thing you're looking at: 'this billboard' and 'same billboard' make the placement the proof",
+        "Board one is unbranded (just a quote mark, a sentence and an arrow), so the reveal on board two lands as a payoff, not a repeat",
+        "One URL, one five-word line, the logo in red; nothing else competes, so the pair reads in the few seconds a passer-by gives it",
+        "Site chosen for dwell time (a bus stop opposite) rather than reach, so people have time to read both boards"
+      ],
+      "sections": [
+        {
+          "name": "Hook",
+          "notes": "The left board looks like a pull quote, not an ad: black field, outlined quote marks, 'I was quoted £650 for this billboard' and a white arrow. A complaint in someone else's voice, with a number in it, makes you look to see who is complaining."
+        },
+        {
+          "name": "Message / headline",
+          "notes": "'Same billboard. Half the price.' Five words, two short sentences, no adjectives. It only works because the first board set up the number, so the headline can do the maths for you."
+        },
+        {
+          "name": "Visual / hero",
+          "notes": "The right board is printed as torn white paper revealing a black hole with the red 'Loud!' wordmark and 'OOH' in white, as if the agency has ripped through the overpriced poster. The paper-tear is a cliché, but here it means something specific: tearing up the old price."
+        },
+        {
+          "name": "CTA",
+          "notes": "Just 'loudooh.co.uk' in red under the line. The site publishes its prices openly, so the URL completes the promise the boards make: you can see the number without a call."
+        },
+        {
+          "name": "Fine print",
+          "notes": "A small footnote dates and sizes the competing quote (48-sheet, two weeks, May 2026). It makes the comparison look accountable, although the quoted figure is slightly lower than the headline's round £650."
+        }
+      ],
+      "principle": {
+        "title": "Put the real number up, and let the next placement answer it",
+        "explanation": "A specific figure is believable and checkable in a way a claim like 'affordable' never is, and splitting the setup and the payoff across two adjacent placements lets the viewer do the comparison themselves, which makes it stick. The placement isn't just where the ad runs; it's part of the sentence.",
+        "howToApply": "When an Aperture campaign has two neighbouring slots (a billboard pair, a magazine spread, two carousel cards, a postcard front and back), write the setup with a real number on the first (a list price, days on market, a previous sale on the street) and the answer on the second. Keep the first one unbranded and quiet, and put the logo and the one URL only on the payoff."
+      },
+      "tags": [
+        "ooh",
+        "billboard",
+        "copywriting",
+        "pricing",
+        "diptych",
+        "launch"
+      ]
+    },
+    {
+      "date": "2026-11-23",
+      "source": "daily",
+      "kind": "designer",
+      "site": {
+        "name": "Landor",
+        "url": "https://en.wikipedia.org/wiki/Landor_Associates"
+      },
+      "image": "images/2026-11-23-designer-landor.jpg",
+      "category": "Legendary studio · brand strategy and identity consultancy (San Francisco, 1941 → global)",
+      "when": "Founded 1941 in San Francisco by Walter Landor (1913–1995, German-born American) with Josephine Landor; now part of WPP",
+      "tagline": "The studio that turned packaging design into brand consulting, putting research and strategy in front of every mark it drew.",
+      "summary": "Walter Landor trained in Munich and London, settled in San Francisco and founded a small packaging and design office in 1941 with his wife Josephine. His conviction, often quoted as 'products are made in the factory, but brands are created in the mind', pushed the practice to study how people actually perceive and shop for a thing before designing it, and to sell strategy, naming and research alongside the artwork. From 1964 to 1986 the studio worked aboard the Klamath, a converted ferryboat moored on the bay, which became part of how it sold itself to clients. Its later work includes the FedEx identity (1994, led by Lindon Leader, with the hidden arrow between the E and the x) and BP's Helios (2000).",
+      "whatWorks": [
+        "Start with how the customer perceives the brand, not with the logo: research comes before sketching",
+        "Judge a design where it is bought or seen, next to its competitors (on the shelf, on the truck, on the tail fin), never alone on a presentation board",
+        "Sell the thinking as a deliverable: strategy, naming and research are part of the job, not free extras before the design",
+        "Build in one detail that rewards a second look (the FedEx arrow) without letting it compete with legibility at first glance",
+        "Make the workplace part of the pitch: the Klamath ferryboat office was where clients came to see how the studio thought",
+        "Design the system for every application at once (vehicles, signage, packaging), so the mark survives the worst surface"
+      ],
+      "sections": [
+        {
+          "name": "How it's structured",
+          "notes": "Began as a husband-and-wife packaging office and grew into a multidisciplinary consultancy that put researchers, strategists, namers and designers under one roof, with offices opened around the world. The studio made the Klamath ferry its headquarters for over twenty years; clients came aboard, and the setting signalled that this was not an ordinary art department."
+        },
+        {
+          "name": "How it takes on work",
+          "notes": "The brief is reframed as a perception problem: what do people currently think and feel about this product, and what should they? Consumer research and competitive audits come first, and the recommendation is presented as a strategy before any visual work is shown."
+        },
+        {
+          "name": "Signature method",
+          "notes": "Test the design in context. Packaging is judged on a shelf against the competitors; an identity is judged on vehicles, uniforms and signage. FedEx shows the method: the mark was tested to read at a distance on moving trucks, the wordmark was simplified for legibility, and the arrow in the negative space is a bonus discovered by close attention, not the brief."
+        },
+        {
+          "name": "What holds it together",
+          "notes": "Walter Landor's belief that a brand lives in people's minds, so design is only finished when it changes how people perceive and choose. That keeps research, strategy and craft in one conversation, and gives clients a reason for every visual decision."
+        }
+      ],
+      "principle": {
+        "title": "Judge the mark in its competitive line-up, never alone",
+        "explanation": "A design presented alone on a white board always looks good; the real test is how it stands up where people meet it, next to everything else asking for their attention. Landor's habit of testing on the shelf and on the truck caught problems a presentation never would.",
+        "howToApply": "Before signing off a postcard, ad or listing page, drop it into a mock-up of where it will actually live: a screenshot of the Instagram feed next to three competitor posts, a photo of the mailbox stack, the Zillow results page. If it doesn't win in that line-up, simplify until it does, before you polish."
+      },
+      "tags": [
+        "brand-strategy",
+        "identity",
+        "research",
+        "studio-practice",
+        "process",
+        "packaging"
+      ]
     }
   ]
 }
