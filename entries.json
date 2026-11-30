@@ -20574,6 +20574,175 @@
         "process",
         "packaging"
       ]
+    },
+    {
+      "date": "2026-11-30",
+      "source": "daily",
+      "kind": "site",
+      "site": {
+        "name": "Daylight",
+        "url": "https://daylightcomputer.com"
+      },
+      "image": "images/2026-11-30-daylight.png",
+      "category": "Product launch / hardware",
+      "tagline": "A 'calm computer' launch page whose palette turns from daylight to night as you scroll, so the scroll itself acts out the product's claim.",
+      "summary": "Daylight sells the DC-1, a tablet with a fast paper-like screen, on the promise that it is easier on your eyes, your sleep and your attention. The page proves it with pacing and colour instead of spec tables: it opens on warm cream and outdoor photographs, keeps long stretches of near-empty space, and then drops to black for the night section, where the only bright thing is the device's amber glow. One orange 'Order now' pill and an 'In stock · Ships in 3-5 business days' line repeat through the page, so the calm never costs the sale. The only caveat: the long manifesto and spacing make the page tall, so the repeated buy button does real work.",
+      "whatWorks": [
+        "The background colour follows a day: cream for the indoor sections, a full-bleed outdoor photograph for 'use it outside', then near-black with an amber screen for 'when lights go off'. The scroll becomes the product story.",
+        "One saturated orange is kept for the buy button and the night-time screen glow, so the colour of the call-to-action is the colour of the product's main benefit.",
+        "A one-line manifesto ('We refuse to accept a future where our devices are exhausting, addictive, and distracting') gets a whole screen of cream to itself before any feature is shown.",
+        "Every feature is shown as a photograph of a hand holding the device in real light (on grass, on a hillside, by a fire), never as a floating render on a gradient.",
+        "Delivery reassurance sits under every 'Order now' ('✓ In stock · Ships in 3-5 business days'), answering the buyer's next question where the button is.",
+        "Proof is shown as dated tweets from named founders and designers, with job titles and timestamps, and a signed founder note on why the company is a Public Benefit Corporation."
+      ],
+      "sections": [
+        {
+          "name": "Hero",
+          "notes": "'The computer, de-invented' in light-weight type over a photograph of the DC-1 lying on mossy ground with a sketch on its paper-like screen. A small orange pill and the stock line sit under one sentence of subhead. The image says 'outdoors, analogue, calm' before you read a word."
+        },
+        {
+          "name": "Manifesto",
+          "notes": "A full screen of cream with only the refusal line, set large and centred, then 'Introducing Daylight — a healthier, more human-friendly computer' with Daylight in italic. Letting a belief take a screen before any feature is shown frames every later feature as proof of that belief."
+        },
+        {
+          "name": "Display + use cases",
+          "notes": "A dark, close-cropped photograph of a page under lamp light carries 'The world's first full-speed paper-like display', with three short benefit columns (smooth, calm, healthy). Below, three photo cards — Reading, Note-taking, Writing — each show a real hand doing the task, with one line each."
+        },
+        {
+          "name": "Apps + vision",
+          "notes": "'With all the apps you need' over a small grid of greyscale app icons. Showing familiar apps in monochrome answers 'can I still use my stuff?' while keeping the calm look. A one-line vision statement follows."
+        },
+        {
+          "name": "Outdoors",
+          "notes": "The page goes full-bleed to a woman on a sunny hillside reading the device, with 'it's a computer you can use outside'. Three small icon-and-line facts (no eye strain, battery, no backlight needed) sit under it, so the claim gets its photo first and its specs second."
+        },
+        {
+          "name": "Night",
+          "notes": "The page drops to near-black. Two hands hold the DC-1 with a glowing amber screen: 'When lights go off, enjoy the warm glow'. Then 'Goodbye, blue light' with three facts (better sleep, flicker-free, pure amber). The change of background is the section's argument."
+        },
+        {
+          "name": "Navigation hub, proof + footer",
+          "notes": "'Dive deeper into Daylight' gives four large icon cards (Product, Specs, FAQ, Support). Testimonials are tweet cards on a dark olive field with name, title and timestamp. The founder's signed Public Benefit Corporation note comes before a 'DC-1 at a glance' strip, a last Order now, and a plain footer."
+        }
+      ],
+      "principle": {
+        "title": "Let the background colour act out the product's promise",
+        "explanation": "Most pages keep one background and use words to describe a change (day to night, empty to furnished, winter to summer). Daylight changes the page's own light as you scroll, so the visitor feels the claim before reading it. Because the shift happens just once or twice, it reads as part of the story, not decoration.",
+        "howToApply": "On a listing page, order sections by the time of day the home is best in: bright morning-kitchen photos on an off-white background at the top, then the garden in afternoon light, then twilight exterior photos on a near-black section near the bottom. Keep one accent colour for the contact button the whole way down."
+      },
+      "tags": [
+        "color",
+        "storytelling",
+        "photography",
+        "product-launch",
+        "pacing",
+        "conversion"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "source": "daily",
+      "kind": "ad",
+      "site": {
+        "name": "Bureau Clara Wichmann — '#OpenToEqualPay' (LinkedIn profile-frame campaign)",
+        "url": "https://www.adsoftheworld.com/campaigns/opentoequalpay"
+      },
+      "image": "images/2026-11-30-ad-opentoequalpay.png",
+      "category": "LinkedIn profile frame + paid social",
+      "tagline": "Takes LinkedIn's own green 'Open to Work' profile ring, recolours it aubergine and rewrites it as '#OPENTOEQUALPAY', so every person who adds it becomes the ad.",
+      "when": "Launched 26 November 2026 (Dutch Equal Pay Day), Netherlands — by Amsterdam agency Dawn",
+      "summary": "A Dutch feminist legal group, working with the agency Dawn, didn't buy a big headline. It borrowed a UI element every LinkedIn user already understands: the ring around a profile photo that says 'I'm looking for work'. Same shape, same curved type on the lower arc, but in the organisation's new aubergine and reading #OPENTOEQUALPAY. Supporters add it to their own photo, so the campaign runs on real faces in the feeds of the employers it's aimed at, and paid social key visuals show the same ring on a row of portraits.",
+      "whatWorks": [
+        "Copies a native platform signal exactly (ring shape, gradient fade at the top, upper-case lettering along the lower arc) so it's understood instantly, and changes only the colour and the words.",
+        "The audience is the placement: each supporter's own headshot carries the message to their own network of colleagues and bosses.",
+        "The launch date carries the argument: 26 November is the day Dutch women symbolically start working for free for the rest of the year.",
+        "One brand colour (deep aubergine from the recent rebrand) on plain grey studio portraits, so the ring is the only coloured thing in the frame.",
+        "The paid key visual shows five different women in a row with identical rings, which looks like a movement rather than one model.",
+        "The call to action is a thing to do in under a minute (add the frame), not a page to read."
+      ],
+      "sections": [
+        {
+          "name": "Hook",
+          "notes": "In a LinkedIn feed the ring is read before the face is: people are trained to spot 'Open to Work'. Seeing the familiar ring in the wrong colour with the wrong words makes you stop and read it."
+        },
+        {
+          "name": "Message / headline",
+          "notes": "The hashtag is the whole message, set along the arc where LinkedIn puts its own. 'Open to' reads as willingness and 'equal pay' as the demand, so it says 'I'm ready for this' without anger."
+        },
+        {
+          "name": "Visual / hero",
+          "notes": "Real, unretouched-looking portraits on a pale grey studio backdrop, shoulders and patterned clothing in frame, ring centred on the face. No logo in the creative; the cause is the brand."
+        },
+        {
+          "name": "CTA",
+          "notes": "Add #OpenToEqualPay to your profile picture, supported by a landing page and the line from Dawn's creative director: 'check your payroll and close the pay gap'. Doing the CTA spreads the ad."
+        }
+      ],
+      "principle": {
+        "title": "Hijack a badge your audience already wears",
+        "explanation": "A platform's own UI signals (profile rings, verified ticks, status labels) already carry meaning and get read before anything else on screen. Re-skinning one keeps that instant recognition and adds your message, and because people put it on themselves, the reach comes from their own networks, not paid space.",
+        "howToApply": "For a listing launch, make a profile-photo frame in Aperture colours that mimics the 'Just Listed' style agents already post, with the street name on the lower arc, and give it to the agent and their team to wear for launch week. Keep the shape identical to the convention; change only colour and words."
+      },
+      "tags": [
+        "social",
+        "participation",
+        "platform-native",
+        "cause",
+        "linkedin"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "source": "daily",
+      "kind": "designer",
+      "site": {
+        "name": "Lucian Bernhard",
+        "url": "https://en.wikipedia.org/wiki/Lucian_Bernhard"
+      },
+      "image": "images/2026-11-30-designer-lucian-bernhard.png",
+      "category": "Plakatstil / Sachplakat (object poster), type design",
+      "when": "1883–1972 · German-born, American from 1923",
+      "tagline": "Invented the 'object poster': one product, one hand-lettered brand name, flat colour, nothing else.",
+      "summary": "Bernhard was a largely self-taught Berliner who, in his early twenties, entered a poster competition for Priester matches (c. 1905–06). The often-told story is that his first sketch had a cigar, an ashtray, a checked tablecloth and more; he painted things out until only two matches and the word PRIESTER were left on a dark ground. That reduction became the Sachplakat, or object poster, which shaped German advertising for a decade. He went on to design trademarks and posters for Bosch, Manoli and Adler, drew typefaces (Bernhard Gothic, Bernhard Modern, Bernhard Fashion), and in New York co-founded the Contempora design group and taught.",
+      "whatWorks": [
+        "Subtract by repainting: start with the full scene, then remove things one at a time until taking anything else away would hide what's being sold.",
+        "Show the product, not a story about it: the object itself, drawn large and simply, is the image.",
+        "Hand-letter the brand name as part of the picture, in heavy letterforms drawn for that poster, sized to match the object.",
+        "Use two or three flat colour fields with strong contrast, designed to be read from across a street or a moving tram.",
+        "No slogan and no description: the name and the object are the whole message, so it can't be misread at a glance.",
+        "Turn the lettering into reusable type: his hand-drawn poster letters became commercial typefaces and trademarks."
+      ],
+      "sections": [
+        {
+          "name": "How they begin",
+          "notes": "With the thing itself. Bernhard looked at the product the client sold (matches, a spark plug, shoes, a typewriter) rather than at the lifestyle around it. Early sketches could be full scenes, but the job was to find the single object that stood for the whole brand."
+        },
+        {
+          "name": "Core method",
+          "notes": "Reduction by elimination. In the Priester story he kept repainting until only the matches and the name were left; a friend reportedly took the first version for a cigar advert, which showed that every extra object pulled attention from what was being sold. The finished poster was what survived the cuts."
+        },
+        {
+          "name": "Signature technique",
+          "notes": "Object plus wordmark on flat colour: a simplified, slightly heavy drawing of the product, with the brand name hand-lettered in thick block letters beside it, set on one or two plain fields of colour. The lettering is drawn for that layout, not set from a type case, so name and object read as a single shape."
+        },
+        {
+          "name": "Decision rules / philosophy",
+          "notes": "If a passer-by can't name the product and the brand in one look, something is in the way, so take it out. Colour is for contrast at a distance, not for mood. A strong drawn name lasts longer than a slogan, which is why his lettering later became typefaces and trademarks."
+        }
+      ],
+      "principle": {
+        "title": "Paint out everything that could be mistaken for the subject",
+        "explanation": "Bernhard's first Priester sketch was confusing because the cigar and ashtray were also things a person could think were being sold. Each object left in a layout is a candidate answer to 'what is this for?'. Removing them until only one answer remains is what makes a piece readable in one glance.",
+        "howToApply": "Before signing off a postcard or social tile, ask someone 'what is this selling?' after a two-second look. If they name anything other than the home (the dog, the vase, the agent's car), crop or retouch it out, or choose a photo where the house alone fills the frame. Then hand-tune the address lettering so it reads as one block with the photo."
+      },
+      "tags": [
+        "reduction",
+        "poster",
+        "lettering",
+        "process",
+        "plakatstil",
+        "advertising"
+      ]
     }
   ]
 }
