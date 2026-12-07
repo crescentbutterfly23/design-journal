@@ -20743,6 +20743,173 @@
         "plakatstil",
         "advertising"
       ]
+    },
+    {
+      "date": "2026-12-07",
+      "source": "daily",
+      "kind": "site",
+      "site": {
+        "name": "Granola",
+        "url": "https://www.granola.ai"
+      },
+      "image": "images/2026-12-07-granola.png",
+      "category": "SaaS / AI productivity",
+      "tagline": "An AI note-taker sold in the voice of a paper notebook: a bookish serif, cream app windows set into landscape photographs, and one acid-green accent.",
+      "summary": "Most AI products sell with dark gradients and glowing chips. Granola does the opposite: large serif headlines in near-black on white, product screenshots that look like a paper notepad sitting on a photograph of mountains or water, and a single lime green used for the brand mark, the 'New' badges and one full-bleed section. Every feature is shown on the same sample meeting ('Northwind Sync') as it moves from before, to during, to after the call, so the page tells one story instead of listing tools. A caveat: the long 'Works everywhere you do' block is mostly a heading and a sentence per row with a lot of empty space, and it is the slowest part of the scroll.",
+      "whatWorks": [
+        "One sample meeting ('Northwind Sync', with named attendees and a real-sounding pricing push-back) runs through the before / during / after tabs, so each screenshot continues the last one instead of starting a new demo.",
+        "Serif for every headline and sans for every body line, with no third style: the serif makes software read like a notebook, and the sans keeps the details legible.",
+        "Product UI is framed on landscape photographs (mountain lake, sea, desert rock) rather than a gradient, so the app looks calm and the page never feels like a dashboard.",
+        "One lime-green accent is used three ways only: the 'New' pills, the logo tile, and one full-bleed band for 'Perfect meeting memory'. Everything else is black, white and cream.",
+        "The main objection is answered in the subhead itself: 'Without a meeting bot.' It is repeated as the first value row ('doesn't invite a bot') and again as a feature title ('Humans in the room, not bots').",
+        "Testimonials pair a large serif quote with a small black-and-white headshot and the company's logo, set on charcoal, so the six quotes read like pull quotes in a magazine."
+      ],
+      "sections": [
+        {
+          "name": "Hero",
+          "notes": "'The AI notepad for back-to-back meetings' in a big four-line serif, left-aligned, with 'Notes, actions and memory. Without a meeting bot.' and a single olive-green 'Download for free' pill. On the right, a cream app window titled 'Q3 GTM sync' sits over a collage of lime, black and grey poster fragments, with a small live video-call strip. A small 'New · Crunched 2026 is here' pill above the headline handles news without a banner."
+        },
+        {
+          "name": "Value rows",
+          "notes": "'Effortless notes, enhanced instantly.' followed by three thin ruled rows, each a small line-drawn icon and one sentence (bot-free audio capture, private by default, works with every meeting app). It looks like ruled notebook paper, which fits the product."
+        },
+        {
+          "name": "Logo wall",
+          "notes": "'For the doers' set huge in the serif across the full width, then a charcoal band titled 'Trusted by teams we admire' with twelve greyscale logos (PostHog, Brex, Ramp, Cursor, NVIDIA, Linear and others) on a grid marked with small plus signs."
+        },
+        {
+          "name": "How it works",
+          "notes": "'Granola helps you before, during and after your meetings.' A left-hand list of three stages and three screenshots of the same 'Northwind Sync' note: a prepared brief, a live call with a blank notes pane, then action chips ('List actions', 'Write follow-up email', 'Draft project plan'). Each screenshot sits on a different landscape photograph."
+        },
+        {
+          "name": "Chat + testimonials",
+          "notes": "A full-bleed lime band, 'Perfect meeting memory', with an empty chat box and a 'Team stand-ups' chip. Then a charcoal section, 'Helping busy people through busy days', with '4.96 out of 5 from 14,796 ratings on the App Store' and outlined quote cards from named founders and investors (Linear, a16z, Vercel)."
+        },
+        {
+          "name": "Features",
+          "notes": "'Works everywhere you do, how you do' as a two-column list: serif feature title on the left, one plain sentence on the right, each separated by a hairline rule, with large visuals (an iPhone note on a mountain photo, a macOS 'Join & take notes' notification over a desert rock)."
+        },
+        {
+          "name": "MCP, pricing band and footer",
+          "notes": "A cream 'Use your meeting notes anywhere' section with logo rows of AI tools, then 'Unlimited meeting notes for free' with 'Download for free' and 'View pricing'. The footer is four plain link columns, socials and 'Made with ♥ in Shoreditch'."
+        }
+      ],
+      "principle": {
+        "title": "Demo every feature on one running example",
+        "explanation": "When each feature gets its own fresh mock-up, the visitor has to work out a new context every time and the page reads as a list. Granola uses one invented meeting with named people and a specific problem across every stage, so each screenshot continues the story and the features add up to a day in the buyer's life.",
+        "howToApply": "Pick one real-feeling property and carry it through the whole page or deck: the same address on the Power Pack mock-up, the magazine spread, the digital ad and the property page, shown in the order a seller experiences them (listing day, first weekend, under offer). Don't switch to a different house for each service."
+      },
+      "tags": [
+        "saas",
+        "typography",
+        "serif",
+        "storytelling",
+        "product-ui",
+        "photography"
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "source": "daily",
+      "kind": "ad",
+      "site": {
+        "name": "Milk-Bone — 'Lick to Review' (scented OOH boards + social)",
+        "url": "https://www.adsoftheworld.com/campaigns/lick-to-review"
+      },
+      "image": "images/2026-12-07-ad-milk-bone-lick-to-review.png",
+      "category": "Interactive OOH + social film",
+      "tagline": "Bus-shelter-height boards with a real treat behind a perforated panel, so dogs sniff and lick them, and every smear becomes a 'review'.",
+      "when": "Published November 2026, Toronto, Canada — by Leo Toronto, media by Spark Foundry",
+      "summary": "Milk-Bone and Leo Toronto put boards along popular Toronto dog-walking routes with a real treat sealed behind a panel full of small holes. Dogs catch the scent, press their noses in and lick the glass, and the campaign films that and shares it on social as 'canine-generated product reviews'. The line on the campaign page is the whole idea: 'Humans have Google Reviews. Dogs have licks.' The hero frame is just a white dog, tongue out, nose to the glass, with the bone inches away.",
+      "whatWorks": [
+        "The audience that can't read is the one the board is built for: the scent is the headline and the holes are the call to action.",
+        "The proof is physical and impossible to fake on the spot: nose prints and lick marks on the panel are the 'reviews'.",
+        "Placement is the targeting: boards sit on the routes dog owners already walk every day, at a dog's nose height.",
+        "The key visual needs no copy: one dog, one bone, one pane of glass, shot at eye level with a shallow depth of field, so the frame reads in a second on a phone.",
+        "The social film does the selling to humans: the board is the event, and the clips of dogs reacting are the media that travels."
+      ],
+      "sections": [
+        {
+          "name": "Hook",
+          "notes": "A dog stopping mid-walk and pushing its face into a board. For owners passing by, that is impossible not to watch; on social, the first frame is a tongue on glass."
+        },
+        {
+          "name": "Message / headline",
+          "notes": "'Humans have Google Reviews. Dogs have licks.' It borrows a format everyone knows (star reviews) and swaps the reviewer, so the claim 'dogs love it' turns into evidence."
+        },
+        {
+          "name": "Visual / hero",
+          "notes": "Shot from the dog's level with the street blurred behind: white fur, pink tongue, tan bone and one dark frame edge. The perforations are visible just below the treat, so you understand the mechanism without a diagram."
+        },
+        {
+          "name": "CTA",
+          "notes": "For dogs, the holes themselves. For owners, the reactions shared across Milk-Bone's social channels, where the buying decision is actually made."
+        }
+      ],
+      "principle": {
+        "title": "Let the person who can't read the ad be the one who proves it",
+        "explanation": "Claims like 'dogs love it' or 'buyers love this house' are easy to ignore. When the real user reacts on camera to the actual thing, the reaction becomes the proof, and the people who pay can see it for themselves.",
+        "howToApply": "Film the reaction, not the pitch. At an open house or first viewing, capture the unscripted moment a visitor walks into the best room (with permission) and use that as the hero clip, with the address in the caption, instead of a voice-over listing features."
+      },
+      "tags": [
+        "ooh",
+        "experiential",
+        "pets",
+        "proof",
+        "social"
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "source": "daily",
+      "kind": "designer",
+      "site": {
+        "name": "Shigeo Fukuda",
+        "url": "https://en.wikipedia.org/wiki/Shigeo_Fukuda"
+      },
+      "image": "images/2026-12-07-designer-shigeo-fukuda.png",
+      "category": "Japanese poster design, optical illusion, sculpture",
+      "when": "1932–2009 · Japanese",
+      "tagline": "Built each poster on one visual trick — a reversed shell, a figure-ground swap, a shadow that becomes something else — so a serious message lands as a double take.",
+      "summary": "Fukuda graduated from Tokyo National University of Fine Arts and Music in 1956 and was drawn to the reduced Swiss style. Paul Rand saw his work and helped arrange his first US show at the IBM Gallery in New York in 1967. His best-known poster, 'Victory 1945', shows a shell flying back into the barrel of the gun that fired it; it won the grand prize at the 1975 Warsaw poster contest. He also designed the Expo '70 poster in Osaka and built 'impossible' objects such as 'Lunch With a Helmet On' (1987), a pile of forks, knives and spoons whose shadow is a motorcycle. In 1987 he became the first Japanese designer inducted into the New York Art Directors Club Hall of Fame. The image here is a spread from his 1965 'Romeo and Juliet' book, which tells the play as coloured ribbons for each character.",
+      "whatWorks": [
+        "Reduce the message to one reversal: take an ordinary image of the subject and flip one thing (direction, figure and ground, object and shadow) so the meaning changes.",
+        "Make the trick carry the argument: in 'Victory 1945' the returning shell is the anti-war statement, so no slogan is needed.",
+        "Use flat shapes and very few colours so the trick reads from across a room and in a thumbnail.",
+        "Prototype illusions physically when a drawing can't prove them: build the object, light it, and check the shadow or the reflection from the one angle where it works.",
+        "Treat humour as the delivery for a serious point, not a replacement for it: the double take is what makes people remember the message."
+      ],
+      "sections": [
+        {
+          "name": "How they begin",
+          "notes": "From the subject's most familiar picture: a gun, a fist, a pair of legs, a couple. Fukuda's posters keep that recognisable image and look for the one thing that can be turned around inside it."
+        },
+        {
+          "name": "Core method",
+          "notes": "Reduction to a single visual idea. His posters typically carry one image, flat colour and little or no text, in line with the Swiss reduction he admired. Critics described the results as complex ideas distilled to logo-like simplicity."
+        },
+        {
+          "name": "Signature technique",
+          "notes": "Deliberate deception: figure-ground swaps, reversed motion and shadow sculptures that only resolve from one viewpoint. In 'Lunch With a Helmet On' a welded heap of cutlery looks like junk until the light hits them. The 1965 'Romeo and Juliet' book turns each character into a coloured band, so the plot becomes lines meeting, tangling and breaking."
+        },
+        {
+          "name": "Decision rules / philosophy",
+          "notes": "If the trick needs explaining, it isn't finished. The illusion must serve a cause he cared about (anti-war, environment, human rights for Amnesty International), and it should make the viewer smile before it makes them think."
+        }
+      ],
+      "principle": {
+        "title": "Find the one reversal that makes the point",
+        "explanation": "A single, simple twist on a familiar image holds attention longer than a busy layout, and if the twist is the message, the viewer can't separate the surprise from the meaning. Fukuda's best work has nothing to remove because everything in the frame is the idea.",
+        "howToApply": "For a 'Just Sold' or 'Coming Soon' piece, start from the cliché picture (the yard sign, the front door, the key) and list ten ways to reverse one element: the sign seen from inside the house, the key that is a doorway, the SOLD rider as a shadow. Keep the version a passer-by gets in two seconds and remove everything else."
+      },
+      "tags": [
+        "process",
+        "illusion",
+        "poster",
+        "reduction",
+        "humour",
+        "japan"
+      ]
     }
   ]
 }
