@@ -20910,6 +20910,176 @@
         "humour",
         "japan"
       ]
+    },
+    {
+      "date": "2026-12-16",
+      "source": "daily",
+      "kind": "site",
+      "site": {
+        "name": "The Long Now Foundation",
+        "url": "https://longnow.org/"
+      },
+      "image": "images/2026-12-16-long-now.png",
+      "category": "Nonprofit / cultural institution",
+      "tagline": "A nonprofit that defines its own name with a three-row timeline diagram before it asks for anything.",
+      "summary": "Long Now's home page is one dark, slow scroll that behaves like a short essay: a night-sky photograph, a Brian Eno quote, then a hand-built diagram that draws \"now\" (3 days), \"nowadays\" (30 years) and \"the long now\" (20,000 years) in the same bracket-and-ruler style. Only after the term is understood does the page state its belief, ask you to join, and list what the foundation makes. Years are written with five digits everywhere (01996, 02000 CE), so the idea shows up even in the dates. One caveat: the hero's outlined sign lettering is hard to read against the stars, so the first legible words on the page are the quote below it.",
+      "whatWorks": [
+        "The organisation's name is explained by a diagram, not a paragraph: three timelines of identical construction, each one a bracket, a label in quotes and a span in italics, growing from 3 days to 20,000 years.",
+        "One formatting rule carries the mission: every year has a leading zero (01996, 01968, 01999), in body copy and on the timeline alike.",
+        "Background colour marks the chapters. Indigo-to-magenta for the belief, charcoal for the ask, black-to-burnt-orange for what they make, near-black for the founders' work. No rules or boxes are needed.",
+        "The manifesto is set as short single-sentence paragraphs in a book serif, with the two closing lines stepped up in size instead of being put in a pull-quote box.",
+        "Each project gets the same alternating row: one paragraph, one white line-drawn emblem or wordmark, one outlined pill button. Four very different things (a film, a book, an archive, another film) read as one family.",
+        "The membership ask appears once, after the argument, as a quiet outlined button beside a Stewart Brand quote. The only filled colour button on the whole page is the newsletter Subscribe pill in the footer band."
+      ],
+      "sections": [
+        {
+          "name": "Hero",
+          "notes": "A full-width night photograph: Milky Way, bristlecone-like trees, and an outlined sign sculpture whose last lines read \"used to be the unimaginable future\". The nav is split either side of a centred mark, with Vision, Talks, Ideas and Projects on the left and The Interval, People and Donate on the right. There is no headline and no button; the photograph sets the timescale. The sign's lettering is thin and loses contrast against the sky."
+        },
+        {
+          "name": "Definition diagram",
+          "notes": "Under an Eno quote, three stacked timelines define the term. \"now\" spans yesterday, today, tomorrow. \"nowadays\" spans last decade to next decade. \"the long now\" runs from 08000 BCE to 12000 CE with a wavy line and seven dated drops (glaciers retreat, agriculture, first cities, Giza and Stonehenge, Ise Shrine, industrial and digital revolutions). The three rows share one drawing style, so the jump in scale is the message."
+        },
+        {
+          "name": "Belief",
+          "notes": "Still on the indigo-to-magenta gradient, a narrow left column of serif text sets out the belief in one-sentence paragraphs (\"Everyone in this world would understand themselves as someone else's ancestor\"). A larger closing statement sits to the right under a small circular mark. Type size, not decoration, tells you which lines matter."
+        },
+        {
+          "name": "Join",
+          "notes": "A short charcoal band with a wood-grain texture: \"Will you join us?\", one outlined button (Become a supporting member), and a Stewart Brand quote on the right. It is the only ask in the first two thirds of the page and it comes after the reasoning."
+        },
+        {
+          "name": "What the foundation does",
+          "notes": "On a black-to-burnt-orange gradient, one large sentence says what Long Now is, then two alternating rows pair a paragraph with a white line emblem: the face of the 10,000-year clock, and a geometric mark for The Interval. Links inside the copy are the same warm gold as the gradient."
+        },
+        {
+          "name": "Founders' work",
+          "notes": "A near-black section over a faint photograph of gears. Four alternating rows (We Are As Gods, The Clock of the Long Now, the Whole Earth Catalog, Eno) each use the work's own white wordmark as the image, one paragraph and one outlined button: Watch the trailer, Buy the book, Explore the archive."
+        },
+        {
+          "name": "Newsletter and footer",
+          "notes": "A grey strip with one line and a sky-blue Subscribe pill, then a five-column footer that mirrors the site's sections (Ideas, Talks, Projects, People, Donate) with the circular mark at left and social icons at the bottom right."
+        }
+      ],
+      "principle": {
+        "title": "Define your one term by drawing it at three scales",
+        "explanation": "A term a visitor has not met is a wall between them and everything after it. Long Now removes the wall with one drawing repeated three times at growing scale, so the reader builds the meaning themselves, from something they know (today) to the thing being sold (10,000 years either side). Because the three rows are constructed identically, the only thing that changes is the span, and that difference is the definition.",
+        "howToApply": "When a page depends on one idea the reader may not hold yet (a location, a lot size, a view), draw it three times in one style from familiar to full: the street, the town, the region, each with the same line weight, label style and a stated distance or time. Put it directly under the opening image and before any selling copy."
+      },
+      "tags": [
+        "diagram",
+        "nonprofit",
+        "dark",
+        "typography",
+        "storytelling",
+        "color"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "source": "daily",
+      "kind": "ad",
+      "site": {
+        "name": "PENNY — 'Price Packs' (packaging as the ad, with OOH and digital OOH)",
+        "url": "https://www.adsoftheworld.com/campaigns/price-packs"
+      },
+      "image": "images/2026-12-16-ad-penny-price-packs.png",
+      "category": "Integrated: packaging, OOH and digital OOH",
+      "tagline": "The price is the pack design, printed so large it cannot be quietly raised.",
+      "when": "On shelf from 2 September 2024 in all 2,100 PENNY stores in Germany (Serviceplan); the case film and awards run followed in 2025.",
+      "summary": "German discounter PENNY redesigned own-label staples so the price fills the front of the pack: 1.09 on paprika chips, 0.99 on toast bread, 0.79 on oats, 0.29 on salt. Packaging takes months to produce, so a printed price works as a public promise not to raise it, and that is the whole argument. The posters and screens only had to show the packs in use, close up, with the line \"Für alles in günstig.\" The agency reports more than 1.4 million packs sold in the first four weeks; treat that as a self-reported figure.",
+      "whatWorks": [
+        "The proof is built into the medium: a price printed on packaging cannot be changed overnight, so the design itself is the guarantee.",
+        "One typographic system across five products: rounded heavy numerals set on the diagonal, tone-on-tone with the pack colour (pink on red, orange on cream, navy on blue, white on yellow), and a yellow dot as the decimal point that echoes the dot in the PENNY logo.",
+        "The product name shrinks to a small caption (\"Chips Paprika 200 g\"). The pack shape says what it is, so the type is free to say what it costs.",
+        "Each poster is a cropped kitchen moment with no added headline: salt poured into a pot, a hand reaching into the chip bag, toast beside a boiled egg. The pack's own numerals are the only large type.",
+        "The logo is a small red square tag on every pack, the same size on each, so the brand is present without competing with the number.",
+        "On a shelf next to competitors the pack does comparison shopping for the buyer, with no shelf label needed."
+      ],
+      "sections": [
+        {
+          "name": "Hook",
+          "notes": "A giant number where a brand name or food photograph would be. A price is the one thing packaging never shows large, so 1.09 across a whole chip bag stops the eye in a poster and in the aisle."
+        },
+        {
+          "name": "Message / headline",
+          "notes": "The key visual carries one line, \"Für alles in günstig.\" (roughly: for everything, affordably) and a red tag, \"Erstmal zu Penny\" (Penny first). The street posters drop even that. The unspoken message is the commitment: this price is printed, so it stays."
+        },
+        {
+          "name": "Visual / hero",
+          "notes": "Five packs on a warm wooden table in low side light, each in one flat colour with its price running diagonally. In the outdoor executions a single pack is cropped tight in a real kitchen action, so the numerals fill most of the frame."
+        },
+        {
+          "name": "CTA",
+          "notes": "No button and no offer mechanics. The action is implied by \"Erstmal zu Penny\" and completed in store, where the same object the poster showed is sitting on the shelf at the same price."
+        }
+      ],
+      "principle": {
+        "title": "Make the promise in a medium you can't quietly edit",
+        "explanation": "Anyone can claim low prices on a banner that can be swapped tomorrow, and buyers know it. A claim becomes believable when changing it would be slow, costly or visible. PENNY chose the one surface that takes months to reprint, and the choice of surface did the persuading before any copy was written.",
+        "howToApply": "Pick the one promise a seller most doubts (the launch date, the list of marketing pieces, the response time) and put it somewhere fixed and dated that they keep: printed in the listing presentation they take home, with the date on it. Do not leave it only on a web page or in a slide. Then show that printed piece in the marketing."
+      },
+      "tags": [
+        "packaging",
+        "ooh",
+        "typography",
+        "price",
+        "commitment",
+        "retail"
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "source": "daily",
+      "kind": "designer",
+      "site": {
+        "name": "Edward Johnston",
+        "url": "https://en.wikipedia.org/wiki/Edward_Johnston"
+      },
+      "image": "images/2026-12-16-designer-edward-johnston.png",
+      "category": "Calligraphy, lettering and type design / Arts and Crafts",
+      "when": "1872–1944 · British (born in Uruguay)",
+      "tagline": "Revived formal penmanship from medieval manuscripts, then used what he learned to draw the London Underground's alphabet.",
+      "summary": "Edward Johnston taught himself lettering by studying manuscripts in the British Museum with a broad-edged pen, began teaching at the Central School of Arts and Crafts in 1899, and wrote the standard handbook, Writing & Illuminating, & Lettering, in 1906. In 1913 Frank Pick commissioned him to design an alphabet for the Underground; the result, in use from 1916, is the sans-serif still seen across London's transport, and he also redrew the roundel. His pupils included Eric Gill. His method matters more than his style: he went back to the best surviving originals, learned them with the tool that made them, and reasoned every proportion from there.",
+      "whatWorks": [
+        "Go to the primary source. He worked from the manuscripts themselves, taking a tenth-century English psalter as the model for his teaching hand, not from later copies of copies.",
+        "Let the tool make the shape. A broad-edged pen held at a constant angle produces thick and thin strokes by itself, so the form is a result of the tool and does not need drawing in.",
+        "Fix a few ratios and derive the rest. In the Underground alphabet the stroke is one seventh of the capital height, the O is a circle, and the capitals follow the proportions of Roman inscriptions.",
+        "Keep one trace of the hand. The diamond-shaped dot on i and j is the mark a square pen makes when turned, left in an otherwise geometric alphabet.",
+        "Judge by three named qualities, in order: readableness, beauty, character.",
+        "Teach it to keep it honest. He demonstrated at the blackboard and wrote the method down, which forced every choice to have a reason he could say aloud."
+      ],
+      "sections": [
+        {
+          "name": "How they begin",
+          "notes": "With the best existing example, not a blank sheet. On William Lethaby's advice he studied manuscripts at the British Museum and copied them until he understood how each letter had been made, stroke by stroke and in what order."
+        },
+        {
+          "name": "Core method",
+          "notes": "Reconstruct the tool, then the form. He cut pens to the width the old scribes used and found that pen width, pen angle and letter height set most of what a letter looks like. From this he built the foundational hand, a round upright script developed from Roman and half-uncial forms, as a base that students could learn first and vary later."
+        },
+        {
+          "name": "Signature technique",
+          "notes": "Carrying pen-made proportion into a letter with no pen contrast. For the Underground he drew a sans-serif of even stroke, with capitals on classical Roman proportions, a circular O and a diamond tittle. It reads as modern and still looks settled, because the skeleton is two thousand years old."
+        },
+        {
+          "name": "Decision rules / philosophy",
+          "notes": "A letter must first be readable, then beautiful, then have character, and fitness for the place it will be used decides between options. Not everyone agreed: his pupil Graily Hewitt thought the block letters a betrayal of the Roman standard. Johnston's answer was the brief itself: signs read quickly, at a distance, among advertising."
+        }
+      ],
+      "principle": {
+        "title": "Copy the best original with the tool that made it, then design",
+        "explanation": "Most borrowed styles go wrong because they copy the surface of something without knowing why it looks that way. Johnston learned old letters by making them the way they were first made, which showed him which features were choices and which were results of the tool. Once he knew that, he could keep the proportions and change everything else, and the Underground alphabet is the proof.",
+        "howToApply": "Before designing a new template, take the single best printed example of that kind of piece (a classic property brochure, a well-set magazine spread) and rebuild one page exactly, in the same software and at the same size, measuring margins, type size and leading as you go. Write down the three or four ratios that hold it together, then design the new piece from those ratios and not from its look."
+      },
+      "tags": [
+        "process",
+        "lettering",
+        "typography",
+        "calligraphy",
+        "proportion",
+        "britain"
+      ]
     }
   ]
 }
